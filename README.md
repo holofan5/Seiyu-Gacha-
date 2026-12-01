@@ -2,8 +2,7 @@
 
 実在の声優 2,508 人をカードにして集める、ブラウザで遊べるガチャゲームです。
 
-▶ **遊ぶ：** https://USERNAME.github.io/Seiyu-Gacha/
-（GitHub Pages を有効にすると、このアドレスで公開されます。`USERNAME` はご自身の GitHub ユーザー名です）
+▶ **遊ぶ：** https://holofan5.github.io/Seiyu-Gacha-/
 
 ## 主な機能
 - 単発・10連ガチャ（10連は10枚目SR以上確定、100枚で UR 以上確定の天井）
