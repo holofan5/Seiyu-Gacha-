@@ -13,16 +13,6 @@
 - 声優の Wikipedia などへのリンク、自由ライセンスの顔写真（593 人）
 - お知らせ、プライバシーポリシー
 
-## 公開方法（GitHub Pages）
-1. このフォルダの中身をリポジトリ `Seiyu-Gacha` に置きます。
-2. リポジトリの **Settings → Pages** で、Source を「Deploy from a branch」、Branch を `main` / `(root)` にして保存します。
-3. 数分後に `https://USERNAME.github.io/Seiyu-Gacha/` で遊べます。
-
-## ファイル構成
-- `index.html` … ゲーム本体（1ファイル）
-- `phb/` … 顔写真データ（カード詳細を開いたときに読み込み）
-- `CREDITS.md` … 顔写真の撮影者・ライセンス一覧
-- `.nojekyll` … GitHub Pages でそのまま配信するための設定
 
 ## 著作権について
 - 本ゲームは**非公式のファンサイト**です。掲載している声優ご本人、所属事務所、作品の権利者とは関係ありません。
