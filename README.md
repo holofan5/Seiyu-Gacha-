@@ -2,7 +2,8 @@
 
 実在の声優 2,508 人をカードにして集める、ブラウザで遊べるガチャゲームです。
 
-▶ **遊ぶ：** https://holofan5.github.io/Seiyu-Gacha-/
+▶ **遊ぶ：** https://USERNAME.github.io/Seiyu-Gacha/
+（GitHub Pages を有効にすると、このアドレスで公開されます。`USERNAME` はご自身の GitHub ユーザー名です）
 
 ## 主な機能
 - 単発・10連ガチャ（10連は10枚目SR以上確定、100枚で UR 以上確定の天井）
@@ -13,6 +14,15 @@
 - 声優の Wikipedia などへのリンク、自由ライセンスの顔写真（593 人）
 - お知らせ、プライバシーポリシー
 
+## 公開方法（GitHub Pages）
+1. このフォルダの中身をリポジトリ `Seiyu-Gacha` に置きます。
+2. リポジトリの **Settings → Pages** で、Source を「Deploy from a branch」、Branch を `main` / `(root)` にして保存します。
+3. 数分後に `https://USERNAME.github.io/Seiyu-Gacha/` で遊べます。
+
+## ファイル構成
+- `index.html` … ゲーム本体（顔写真データも含めた1ファイル）
+- `CREDITS.md` … 顔写真の撮影者・ライセンス一覧
+- `.nojekyll` … GitHub Pages でそのまま配信するための設定
 
 ## 著作権について
 - 本ゲームは**非公式のファンサイト**です。掲載している声優ご本人、所属事務所、作品の権利者とは関係ありません。
