@@ -204,6 +204,7 @@
 | ケイリー・ミルズ | dmgice | CC BY 2.0 | Wikimedia Commons | [File:Kayli Mills (54406876034).jpg](https://commons.wikimedia.org/wiki/File:Kayli_Mills_%2854406876034%29.jpg) |
 | ケレン・ゴフ | Super Festivals | CC BY 4.0 | Wikimedia Commons | [File:Kellen Goff Photo Op GalaxyCon Columbus 2025.jpg](https://commons.wikimedia.org/wiki/File:Kellen_Goff_Photo_Op_GalaxyCon_Columbus_2025.jpg) |
 | ケント・ウィリアムズ | dmgice | CC BY 2.0 | Wikimedia Commons | [File:Nan Desu Kan 2021 panel (51430215355) (cropped).jpg](https://commons.wikimedia.org/wiki/File:Nan_Desu_Kan_2021_panel_%2851430215355%29_%28cropped%29.jpg) |
+| ケンドーコバヤシ | 外務省 | CC BY 4.0 | Wikimedia Commons | [File:Kendo Kobayashi 20180703 05.jpg](https://commons.wikimedia.org/wiki/File:Kendo_Kobayashi_20180703_05.jpg) |
 | ケヴィン・アレハンドロ | Gage Skidmore | CC BY-SA 2.0 | Wikimedia Commons | [File:Kevin Alejandro (33021726584) (cropped).jpg](https://commons.wikimedia.org/wiki/File:Kevin_Alejandro_%2833021726584%29_%28cropped%29.jpg) |
 | ケヴィン・コンロイ | Candice Dunlap | CC BY 2.0 | Wikimedia Commons | [File:Kevin Conroy.jpg](https://commons.wikimedia.org/wiki/File:Kevin_Conroy.jpg) |
 | ケヴィン・マイケル・リチャードソン | Gage Skidmore | CC BY-SA 2.0 | Wikimedia Commons | [File:Kevin Michael Richardson (25875895270) (cropped).jpg](https://commons.wikimedia.org/wiki/File:Kevin_Michael_Richardson_%2825875895270%29_%28cropped%29.jpg) |
@@ -346,6 +347,7 @@
 | タラ・サンズ | アメリカ海兵隊（Lance Cpl. Joanna Stauss） | パブリックドメイン | DVIDS | [MCCS Okinawa hosts Comic Con on Camp Foster (2022)](https://www.dvidshub.net/image/7562407/mccs-okinawa-hosts-comic-con-camp-foster) |
 | タラ・ストロング | Tara Rochelle | CC BY-SA 3.0 | Wikimedia Commons | [File:Tara_Strong_Portrait.jpg](https://commons.wikimedia.org/wiki/File:Tara_Strong_Portrait.jpg) |
 | タリエシン・ジャフィ | John Manard | CC BY-SA 4.0 | Wikimedia Commons | [File:Taliesin Jaffe GalaxyCon Raleigh July, 25, 2026 049.jpg](https://commons.wikimedia.org/wiki/File:Taliesin_Jaffe_GalaxyCon_Raleigh_July%2C_25%2C_2026_049.jpg) |
+| ダイアナ・ガーネット | Diana Garnet | CC BY 4.0 | Wikimedia Commons | [File:DianaGarnet.jpg](https://commons.wikimedia.org/wiki/File:DianaGarnet.jpg) |
 | ダグ・コックル | DavidPMaynard | CC BY-SA 4.0 | Wikimedia Commons | [File:Doug_Cockle_at_MCM_Comic_Con_London,_May_2025.jpg](https://commons.wikimedia.org/wiki/File:Doug_Cockle_at_MCM_Comic_Con_London%2C_May_2025.jpg) |
 | ダナ・デラニー | Alan Light | CC BY 2.0 | Flickr | [Dana Delaney](https://www.flickr.com/photos/42274165@N00/211197463) |
 | ダニエル・シュラウフ | NoxxDS | CC BY-SA 4.0 | Wikimedia Commons | [File:Profilbild Daniel Schlauch.jpg](https://commons.wikimedia.org/wiki/File:Profilbild_Daniel_Schlauch.jpg) |
@@ -653,6 +655,7 @@
 | 上戸彩 | Switchstyle | CC BY 2.0 | Wikimedia Commons | [File:Ueto Aya.jpg](https://commons.wikimedia.org/wiki/File:Ueto_Aya.jpg) |
 | 上田吉二郎 | 映画世界社 | パブリックドメイン | Wikimedia Commons | [File:Kichijiro Ueda 1954 Scan10009 160913.jpg](https://commons.wikimedia.org/wiki/File:Kichijiro_Ueda_1954_Scan10009_160913.jpg) |
 | 下田麻美 | fukapon | CC BY 2.0 | Wikimedia Commons | [File:下田麻美_ミニアルバム『DREAM』発売記念_(5339078490).jpg](https://commons.wikimedia.org/wiki/File:%E4%B8%8B%E7%94%B0%E9%BA%BB%E7%BE%8E_%E3%83%9F%E3%83%8B%E3%82%A2%E3%83%AB%E3%83%90%E3%83%A0%E3%80%8EDREAM%E3%80%8F%E7%99%BA%E5%A3%B2%E8%A8%98%E5%BF%B5_%285339078490%29.jpg) |
+| 中尾明慶 | BuzzFeed Japan | CC BY 3.0 | Wikimedia Commons | [File:Akiyoshi Nakao F1 2025-06-26.png](https://commons.wikimedia.org/wiki/File:Akiyoshi_Nakao_F1_2025-06-26.png) |
 | 中尾隆聖 | dmgice | CC BY 2.0 | Wikimedia Commons | [File:Ryūsei Nakao (38122888406).jpg](https://commons.wikimedia.org/wiki/File:Ry%C5%ABsei_Nakao_%2838122888406%29.jpg) |
 | 中山千夏 |  | パブリックドメイン | Wikimedia Commons | [File:Thirty-Years-of-Toho-6.jpg](https://commons.wikimedia.org/wiki/File:Thirty-Years-of-Toho-6.jpg) |
 | 中島ヨシキ | numan ch-ヌーマンチャンネル-【公式】 | CC BY 3.0 | Wikimedia Commons | [File:Yoshiki Nakajima 20180808 2.jpg](https://commons.wikimedia.org/wiki/File:Yoshiki_Nakajima_20180808_2.jpg) |
@@ -686,6 +689,7 @@
 | 伊月ゆい | Mach66 | CC BY-SA 4.0 | Wikimedia Commons | [File:Yui Itsuki.png](https://commons.wikimedia.org/wiki/File:Yui_Itsuki.png) |
 | 伊瀬茉莉也 | Dick Thomas Johnson | CC BY 2.0 | Wikimedia Commons | [File:Ise Mariya from "A Few Moments of Cheers" at Red Carpet of the Tokyo International Film Festival 2024 (54577875481).jpg](https://commons.wikimedia.org/wiki/File:Ise_Mariya_from_%22A_Few_Moments_of_Cheers%22_at_Red_Carpet_of_the_Tokyo_International_Film_Festival_2024_%2854577875481%29.jpg) |
 | 伊藤かな恵 | Michael Ocampo | CC BY 2.0 | Wikimedia Commons | [File:FanimeCon 2017 125 Kanae Ito.jpg](https://commons.wikimedia.org/wiki/File:FanimeCon_2017_125_Kanae_Ito.jpg) |
+| 伊藤和晃 | 内閣官房内閣広報室 | CC BY 4.0 | Wikimedia Commons | [File:Kazuaki Ito 2006.jpg](https://commons.wikimedia.org/wiki/File:Kazuaki_Ito_2006.jpg) |
 | 伊藤昌弘 | What-ifwonderland | CC BY 4.0 | Wikimedia Commons | [File:Masahiro_Ito_(_Voice_Actor_).jpg](https://commons.wikimedia.org/wiki/File:Masahiro_Ito_%28_Voice_Actor_%29.jpg) |
 | 伊藤美来 | 総務省 | CC BY-SA 4.0 | Wikimedia Commons | [File:総務省ワイドFM伊藤美来2026年5月.png](https://commons.wikimedia.org/wiki/File:%E7%B7%8F%E5%8B%99%E7%9C%81%E3%83%AF%E3%82%A4%E3%83%89FM%E4%BC%8A%E8%97%A4%E7%BE%8E%E6%9D%A52026%E5%B9%B45%E6%9C%88.png) |
 | 伊達朱里紗 | Midorenjar | CC BY-SA 4.0 | Wikimedia Commons | [File:日本プロ麻雀連盟伊達朱里紗プロの写真.jpg](https://commons.wikimedia.org/wiki/File:%E6%97%A5%E6%9C%AC%E3%83%97%E3%83%AD%E9%BA%BB%E9%9B%80%E9%80%A3%E7%9B%9F%E4%BC%8A%E9%81%94%E6%9C%B1%E9%87%8C%E7%B4%97%E3%83%97%E3%83%AD%E3%81%AE%E5%86%99%E7%9C%9F.jpg) |
@@ -698,6 +702,7 @@
 | 佐藤亜美菜 | idolgraphy | CC BY 4.0 | Wikimedia Commons | [File:130413 AKB48 at Tokyo Auto Salon Singapore Meet & Greet 2 and Performance (6).jpg](https://commons.wikimedia.org/wiki/File:130413_AKB48_at_Tokyo_Auto_Salon_Singapore_Meet_%26_Greet_2_and_Performance_%286%29.jpg) |
 | 佐藤聡美 | Michael Ocampo | CC BY 2.0 | Wikimedia Commons | [File:Satomi Sato at FanimeCon 2018.jpg](https://commons.wikimedia.org/wiki/File:Satomi_Sato_at_FanimeCon_2018.jpg) |
 | 佐野史郎 | Dick Thomas Johnson | CC BY 2.0 | Wikimedia Commons | [File:Sano Shiro from "Snow Woman" at Opening Ceremony of the Tokyo International Film Festival 2016 (32830733983).jpg](https://commons.wikimedia.org/wiki/File:Sano_Shiro_from_%22Snow_Woman%22_at_Opening_Ceremony_of_the_Tokyo_International_Film_Festival_2016_%2832830733983%29.jpg) |
+| 佐野浅夫 | Unknown Author | パブリックドメイン | Wikimedia Commons | [File:佐野浅夫.png](https://commons.wikimedia.org/wiki/File:%E4%BD%90%E9%87%8E%E6%B5%85%E5%A4%AB.png) |
 | 保住有哉 | numan ch-ヌーマンチャンネル-【公式】 | CC BY 3.0 | Wikimedia Commons | [File:Yuya Hozumi 20190213.jpg](https://commons.wikimedia.org/wiki/File:Yuya_Hozumi_20190213.jpg) |
 | 倉丸莉子 | むっくん85 | CC BY 4.0 | Wikimedia Commons | [File:倉丸莉子さん.jpg](https://commons.wikimedia.org/wiki/File:%E5%80%89%E4%B8%B8%E8%8E%89%E5%AD%90%E3%81%95%E3%82%93.jpg) |
 | 倍賞千恵子 | Dick Thomas Johnson | CC BY 2.0 | Wikimedia Commons | [File:Chieko Baishō at the Tokyo International Film Festival 2019 (49013476248) (cropped).jpg](https://commons.wikimedia.org/wiki/File:Chieko_Baish%C5%8D_at_the_Tokyo_International_Film_Festival_2019_%2849013476248%29_%28cropped%29.jpg) |
@@ -714,10 +719,14 @@
 | 別所哲也 | Dick Thomas Johnson | CC BY 2.0 | Wikimedia Commons | [File:Bessho Tetsuya from "That Moment, My Heart Cried" at Opening Ceremony of the Tokyo International Film Festival 2019 (49013769057).jpg](https://commons.wikimedia.org/wiki/File:Bessho_Tetsuya_from_%22That_Moment%2C_My_Heart_Cried%22_at_Opening_Ceremony_of_the_Tokyo_International_Film_Festival_2019_%2849013769057%29.jpg) |
 | 前島亜美 | *_* | CC BY 2.0 | Wikimedia Commons | [File:私も、前島亜美です。6.12 (8972764557).jpg](https://commons.wikimedia.org/wiki/File:%E7%A7%81%E3%82%82%E3%80%81%E5%89%8D%E5%B3%B6%E4%BA%9C%E7%BE%8E%E3%81%A7%E3%81%99%E3%80%826.12_%288972764557%29.jpg) |
 | 前田愛 | DJ-Nerdgasm | CC BY-SA 4.0 | Wikimedia Commons | [File:Ai Maeda Singing at Anime Oasis Reborn in 2015.png](https://commons.wikimedia.org/wiki/File:Ai_Maeda_Singing_at_Anime_Oasis_Reborn_in_2015.png) |
+| 劇団ひとり | Dick Thomas Johnson | CC BY 2.0 | Wikimedia Commons | [File:Yokohama International Film Festival 2024 Gekidan Hitori (53867987087).jpg](https://commons.wikimedia.org/wiki/File:Yokohama_International_Film_Festival_2024_Gekidan_Hitori_%2853867987087%29.jpg) |
+| 加藤夏希 | STB-1 | CC BY-SA 4.0 | Wikimedia Commons | [File:Kato natsuki.jpg](https://commons.wikimedia.org/wiki/File:Kato_natsuki.jpg) |
+| 加藤武 | 映画評論社 | パブリックドメイン | Wikimedia Commons | [File:Eiga-Hyoron-1965-July-2.jpg](https://commons.wikimedia.org/wiki/File:Eiga-Hyoron-1965-July-2.jpg) |
 | 加藤道子 | 産業経済新聞社『サンケイグラフ』1954年 | パブリックドメイン | Wikimedia Commons | [File:Kato-Michiko-1.jpg](https://commons.wikimedia.org/wiki/File:Kato-Michiko-1.jpg) |
 | 加藤里保菜 | リバプール公式YouTubeチャンネル | CC BY 3.0 | Wikimedia Commons | [File:加藤里保菜.jpg](https://commons.wikimedia.org/wiki/File:%E5%8A%A0%E8%97%A4%E9%87%8C%E4%BF%9D%E8%8F%9C.jpg) |
 | 勝杏里 | アメリカ海兵隊（Cpl. Jonathan Delgado） | パブリックドメイン | DVIDS | [MCCS Okinawa hosts Comic Con on Camp Foster (2022)](https://www.dvidshub.net/image/7553637/mccs-okinawa-hosts-comic-con-camp-foster) |
 | 北原文枝 | 朝日新聞社 | パブリックドメイン | Wikimedia Commons | [File:Kitahara Fumie.JPG](https://commons.wikimedia.org/wiki/File:Kitahara_Fumie.JPG) |
+| 北大路欣也 | 東映 (Toei Company, Ltd.) | パブリックドメイン | Wikimedia Commons | [File:Kin'ya Kitaoji Studio Still from Wakagimi to Jinanbo 1961 Scan10001.jpg](https://commons.wikimedia.org/wiki/File:Kin%27ya_Kitaoji_Studio_Still_from_Wakagimi_to_Jinanbo_1961_Scan10001.jpg) |
 | 北川景子 | Dick Thomas Johnson | CC BY 2.0 | Wikimedia Commons | [File:Kitagawa Keiko "Something Like Something Like It" at Opening Ceremony of the 28th Tokyo International Film Festival (22430199775).jpg](https://commons.wikimedia.org/wiki/File:Kitagawa_Keiko_%22Something_Like_Something_Like_It%22_at_Opening_Ceremony_of_the_28th_Tokyo_International_Film_Festival_%2822430199775%29.jpg) |
 | 北村匠海 | Dick Thomas Johnson | CC BY 2.0 | Wikimedia Commons | [File:Kitamura Takumi from "Tremble All You Want" at Opening Ceremony of the Tokyo International Film Festival 2017 (26331141758).jpg](https://commons.wikimedia.org/wiki/File:Kitamura_Takumi_from_%22Tremble_All_You_Want%22_at_Opening_Ceremony_of_the_Tokyo_International_Film_Festival_2017_%2826331141758%29.jpg) |
 | 北村和夫 | 文学座編集室 | パブリックドメイン | Wikimedia Commons | [File:Kazuo Kitamura 1954 IMG 20190526 0004.jpg](https://commons.wikimedia.org/wiki/File:Kazuo_Kitamura_1954_IMG_20190526_0004.jpg) |
@@ -727,6 +736,7 @@
 | 原奈津子 | ひのペンギン | CC BY-SA 4.0 | Wikimedia Commons | [File:Haranatsuko2.jpg](https://commons.wikimedia.org/wiki/File:Haranatsuko2.jpg) |
 | 原菜乃華 |  | CC BY-SA 3.0 | Wikimedia Commons | [File:Nanoka Hara, 2023.jpg](https://commons.wikimedia.org/wiki/File:Nanoka_Hara%2C_2023.jpg) |
 | 古川登志夫 | Soppakanuuna | CC BY-SA 3.0 | Wikimedia Commons | [File:Toshio Furukawa.jpg](https://commons.wikimedia.org/wiki/File:Toshio_Furukawa.jpg) |
+| 古田新太 | Dick Thomas Johnson | CC BY 2.0 | Wikimedia Commons | [File:Furuta Arata from "Stray Nightingale" at Opening Ceremony of the Tokyo International Film Festival 2016 (33260116030).jpg](https://commons.wikimedia.org/wiki/File:Furuta_Arata_from_%22Stray_Nightingale%22_at_Opening_Ceremony_of_the_Tokyo_International_Film_Festival_2016_%2833260116030%29.jpg) |
 | 古谷徹 | Dick Thomas Johnson | CC BY 2.0 | Wikimedia Commons | [File:Furuya Toru "The World of Gundam" at Opening Ceremony of the 28th Tokyo International Film Festival (22243451158).jpg](https://commons.wikimedia.org/wiki/File:Furuya_Toru_%22The_World_of_Gundam%22_at_Opening_Ceremony_of_the_28th_Tokyo_International_Film_Festival_%2822243451158%29.jpg) |
 | 吉岡茉祐 | paranda☆UP DATE | CC BY 2.0 | Wikimedia Commons | [File:Mayu Yoshioka.jpg](https://commons.wikimedia.org/wiki/File:Mayu_Yoshioka.jpg) |
 | 吉川友 | 台網TNTV中網CTTV華網TVTV中華網TVCS陸視MLTV陸網TVTS民網TVPS | CC BY 3.0 | Wikimedia Commons | [File:You Kikkawa Kaohsiung Pier 2 Animation Festival, headshot.jpg](https://commons.wikimedia.org/wiki/File:You_Kikkawa_Kaohsiung_Pier_2_Animation_Festival%2C_headshot.jpg) |
@@ -762,6 +772,7 @@
 | 大竹宏 | Takechangs | CC BY-SA 4.0 | Wikimedia Commons | [File:OhtakeHiroshi wiki2015.jpg](https://commons.wikimedia.org/wiki/File:OhtakeHiroshi_wiki2015.jpg) |
 | 大野まりな | Umesyu789 | CC BY-SA 4.0 | Wikimedia Commons | [File:Oono Marina at MARQUEE 20190608-trim02.jpg](https://commons.wikimedia.org/wiki/File:Oono_Marina_at_MARQUEE_20190608-trim02.jpg) |
 | 天城サリー | うえし | CC0 | Wikimedia Commons | [File:240728 AFACSF2024 天城サリートークステージ.jpg](https://commons.wikimedia.org/wiki/File:240728_AFACSF2024_%E5%A4%A9%E5%9F%8E%E3%82%B5%E3%83%AA%E3%83%BC%E3%83%88%E3%83%BC%E3%82%AF%E3%82%B9%E3%83%86%E3%83%BC%E3%82%B8.jpg) |
+| 天神英貴 | A Six-String Samurai | CC BY 4.0 | Wikimedia Commons | [File:Tenjin at Shanghai Wonder Festival.jpg](https://commons.wikimedia.org/wiki/File:Tenjin_at_Shanghai_Wonder_Festival.jpg) |
 | 天﨑滉平 | numan ch-ヌーマンチャンネル-【公式】 | CC BY-SA 4.0 | Wikimedia Commons | [File:Kouhei Amasaki 20180920.jpg](https://commons.wikimedia.org/wiki/File:Kouhei_Amasaki_20180920.jpg) |
 | 太宰久雄 | 日本放送出版協会『NHK年鑑 1956』 | パブリックドメイン | Wikimedia Commons | [File:Actor Hisao Dazai 1955.png](https://commons.wikimedia.org/wiki/File:Actor_Hisao_Dazai_1955.png) |
 | 太田淑子 | 宝塚歌劇団 | パブリックドメイン | Wikimedia Commons | [File:Actress Sonoko Wakagi 1954.png](https://commons.wikimedia.org/wiki/File:Actress_Sonoko_Wakagi_1954.png) |
@@ -787,8 +798,10 @@
 | 小山力也 | Erika Rodriguez | CC BY-SA 2.0 | Wikimedia Commons | [File:Rikiya Koyama.jpg](https://commons.wikimedia.org/wiki/File:Rikiya_Koyama.jpg) |
 | 小山源喜 | 日本放送出版協会 | パブリックドメイン | Wikimedia Commons | [File:Actor Genki Koyama 1955.png](https://commons.wikimedia.org/wiki/File:Actor_Genki_Koyama_1955.png) |
 | 小市眞琴 | Yumeto | CC BY-SA 4.0 | Wikimedia Commons | [File:20260329 Koichi Makoto at Illusion Feather 16 (145916).jpg](https://commons.wikimedia.org/wiki/File:20260329_Koichi_Makoto_at_Illusion_Feather_16_%28145916%29.jpg) |
+| 小手伸也 | マイナビニュース【エンタメ・ホビー】 | CC BY 3.0 | Wikimedia Commons | [File:Shinya Kote 20190802.jpg](https://commons.wikimedia.org/wiki/File:Shinya_Kote_20190802.jpg) |
 | 小松未可子 | ファンキルチャンネル | CC BY 3.0 | Wikimedia Commons | [File:【二代目ファンキル先生 -39】みかこし登場！一周年特別企画② 【小松未可子】(2).jpg](https://commons.wikimedia.org/wiki/File:%E3%80%90%E4%BA%8C%E4%BB%A3%E7%9B%AE%E3%83%95%E3%82%A1%E3%83%B3%E3%82%AD%E3%83%AB%E5%85%88%E7%94%9F_-39%E3%80%91%E3%81%BF%E3%81%8B%E3%81%93%E3%81%97%E7%99%BB%E5%A0%B4%EF%BC%81%E4%B8%80%E5%91%A8%E5%B9%B4%E7%89%B9%E5%88%A5%E4%BC%81%E7%94%BB%E2%91%A1_%E3%80%90%E5%B0%8F%E6%9D%BE%E6%9C%AA%E5%8F%AF%E5%AD%90%E3%80%91%282%29.jpg) |
 | 小林星蘭 | Dick Thomas Johnson | CC BY 2.0 | Wikimedia Commons | [File:Seiran Kobayashi at Okja Japan Premiere, 2017.jpg](https://commons.wikimedia.org/wiki/File:Seiran_Kobayashi_at_Okja_Japan_Premiere%2C_2017.jpg) |
+| 小林昭二 | 芸能春秋社 | パブリックドメイン | Wikimedia Commons | [File:小林昭二.png](https://commons.wikimedia.org/wiki/File:%E5%B0%8F%E6%9E%97%E6%98%AD%E4%BA%8C.png) |
 | 小林未沙 | 麻雀ウォッチ | CC BY 3.0 | Wikimedia Commons | [File:Misa Kobayashi 2018.jpg](https://commons.wikimedia.org/wiki/File:Misa_Kobayashi_2018.jpg) |
 | 小林桂樹 | 新東宝 | パブリックドメイン | Wikimedia Commons | [File:Keiju Kobayashi Studio Still from Atsukama-shi to Oyakama-shi 1955 Scan10002 161022.jpg](https://commons.wikimedia.org/wiki/File:Keiju_Kobayashi_Studio_Still_from_Atsukama-shi_to_Oyakama-shi_1955_Scan10002_161022.jpg) |
 | 小栗旬 | K6ka | CC BY-SA 4.0 | Wikimedia Commons | [File:Shun Oguri portrait from TIFF 2026.jpg](https://commons.wikimedia.org/wiki/File:Shun_Oguri_portrait_from_TIFF_2026.jpg) |
@@ -809,19 +822,23 @@
 | 山口勝平 | Gage Skidmore | CC BY-SA 3.0 | Wikimedia Commons | [File:Kappei Yamaguchi by Gage Skidmore.jpg](https://commons.wikimedia.org/wiki/File:Kappei_Yamaguchi_by_Gage_Skidmore.jpg) |
 | 山口由里子 | BreakdownDiode | CC BY-SA 3.0 | Wikimedia Commons | [File:Yuriko Yamaguchi at Xiamen International Animation Festival Oct 27,2013.jpg](https://commons.wikimedia.org/wiki/File:Yuriko_Yamaguchi_at_Xiamen_International_Animation_Festival_Oct_27%2C2013.jpg) |
 | 山寺宏一 | テリー土屋のくるまの話【公式】 | CC BY 3.0 | Wikimedia Commons | [File:Yamadera Koichi.png](https://commons.wikimedia.org/wiki/File:Yamadera_Koichi.png) |
+| 山本圭 | 国際情報社 | パブリックドメイン | Wikimedia Commons | [File:Kei-Yamamoto-1.png](https://commons.wikimedia.org/wiki/File:Kei-Yamamoto-1.png) |
 | 山本希望 | リバプール公式YouTubeチャンネル | CC BY 3.0 | Wikimedia Commons | [File:Nozomi Yamamoto 2021.jpg](https://commons.wikimedia.org/wiki/File:Nozomi_Yamamoto_2021.jpg) |
 | 山本耕史 | Ogiyoshisan | CC BY-SA 4.0 | Wikimedia Commons | [File:Koji Yamamoto actor IMG 7799r R 20151025 (cropped).JPG](https://commons.wikimedia.org/wiki/File:Koji_Yamamoto_actor_IMG_7799r_R_20151025_%28cropped%29.JPG) |
 | 山本麻里安 | Leonides T. Saguisag, Jr | CC BY-SA 3.0 | Wikimedia Commons | [File:Maria Yamamoto Fanime 2005 Meet the Guests reception.jpg](https://commons.wikimedia.org/wiki/File:Maria_Yamamoto_Fanime_2005_Meet_the_Guests_reception.jpg) |
 | 山田孝之 | Dick Thomas Johnson | CC BY 2.0 | Wikimedia Commons | [File:Yokohama International Film Festival 2023 Yamada Takayuki (53090639376).jpg](https://commons.wikimedia.org/wiki/File:Yokohama_International_Film_Festival_2023_Yamada_Takayuki_%2853090639376%29.jpg) |
 | 山田麻莉奈 | FIRE in CLUB CITTA' CIRCLE | CC BY 3.0 | Wikimedia Commons | [File:【CIRCLE FIRE vol.4】フォーリンポップ from 邪神ちゃんドロップキック【出演へのメッセージ】.webm](https://commons.wikimedia.org/wiki/File:%E3%80%90CIRCLE_FIRE_vol.4%E3%80%91%E3%83%95%E3%82%A9%E3%83%BC%E3%83%AA%E3%83%B3%E3%83%9D%E3%83%83%E3%83%97_from_%E9%82%AA%E7%A5%9E%E3%81%A1%E3%82%83%E3%82%93%E3%83%89%E3%83%AD%E3%83%83%E3%83%97%E3%82%AD%E3%83%83%E3%82%AF%E3%80%90%E5%87%BA%E6%BC%94%E3%81%B8%E3%81%AE%E3%83%A1%E3%83%83%E3%82%BB%E3%83%BC%E3%82%B8%E3%80%91.webm) |
 | 山路和弘 | Warmstone11 | CC BY-SA 4.0 | Wikimedia Commons | [File:Kazuhiro Yamaji.jpg](https://commons.wikimedia.org/wiki/File:Kazuhiro_Yamaji.jpg) |
+| 山里亮太 | 金融庁 | CC BY 4.0 | Wikimedia Commons | [File:Ryota Yamasato 20240213.jpg](https://commons.wikimedia.org/wiki/File:Ryota_Yamasato_20240213.jpg) |
 | 岡本信彦 | Erika_Rodriguez | CC BY-SA 2.0 | Wikimedia Commons | [File:Nobuhiko Okamoto at Anime Expo 2012.jpg](https://commons.wikimedia.org/wiki/File:Nobuhiko_Okamoto_at_Anime_Expo_2012.jpg) |
 | 岡田夢以 | PEACE PHANTA | CC BY-SA 4.0 | Wikimedia Commons | [File:Mei Okada.jpg](https://commons.wikimedia.org/wiki/File:Mei_Okada.jpg) |
+| 岩永洋昭 | numan ch-ヌーマンチャンネル-【公式】 | CC BY 3.0 | Wikimedia Commons | [File:Hiroaki Iwanaga from "Touken Ranbu" 20190205.jpg](https://commons.wikimedia.org/wiki/File:Hiroaki_Iwanaga_from_%22Touken_Ranbu%22_20190205.jpg) |
 | 岩田華怜 | 高木あゆみ | CC BY-SA 4.0 | Wikimedia Commons | [File:Iwata Karen 20241104 (cropped).jpg](https://commons.wikimedia.org/wiki/File:Iwata_Karen_20241104_%28cropped%29.jpg) |
 | 岩男潤子 | ファイルマーチ | CC BY-SA 3.0 | Wikimedia Commons | [File:JunkoIwao.jpg](https://commons.wikimedia.org/wiki/File:JunkoIwao.jpg) |
 | 岬なこ | Yumeto | CC BY-SA 4.0 | Wikimedia Commons | [File:20260811 Misaki Nako at the ‘CONTENT CAFE powered by Bandai Namco Music Live’ Grand Open Event.jpg](https://commons.wikimedia.org/wiki/File:20260811_Misaki_Nako_at_the_%E2%80%98CONTENT_CAFE_powered_by_Bandai_Namco_Music_Live%E2%80%99_Grand_Open_Event.jpg) |
 | 岸尾だいすけ | Danny Choo | CC BY-SA 2.0 | Wikimedia Commons | [File:Daisuke Kishio.jpg](https://commons.wikimedia.org/wiki/File:Daisuke_Kishio.jpg) |
 | 岸田今日子 | 婦人生活社 | パブリックドメイン | Wikimedia Commons | [File:Fujin-Seikatsu-1954-September-1.jpg](https://commons.wikimedia.org/wiki/File:Fujin-Seikatsu-1954-September-1.jpg) |
+| 岸田森 | 婦人生活社 | パブリックドメイン | Wikimedia Commons | [File:Fujin-Seikatsu-1966-Octoberl-1-cropped.jpg](https://commons.wikimedia.org/wiki/File:Fujin-Seikatsu-1966-Octoberl-1-cropped.jpg) |
 | 島本須美 | Nihonjoe | CC BY-SA 2.5 | Wikimedia Commons | [File:Sumi Shimamoto at Sakura-Con 2007 Crop.png](https://commons.wikimedia.org/wiki/File:Sumi_Shimamoto_at_Sakura-Con_2007_Crop.png) |
 | 島﨑信長 | HoneyWorks OFFICIAL | CC BY 3.0 | Wikimedia Commons | [File:Nobunaga Shimazaki 島﨑 信長 2022.jpg](https://commons.wikimedia.org/wiki/File:Nobunaga_Shimazaki_%E5%B3%B6%EF%A8%91_%E4%BF%A1%E9%95%B7_2022.jpg) |
 | 川久保潔 | 日本放送出版協会 | パブリックドメイン | Wikimedia Commons | [File:Actor Kiyoshi Kawakubo 1955.png](https://commons.wikimedia.org/wiki/File:Actor_Kiyoshi_Kawakubo_1955.png) |
@@ -832,6 +849,7 @@
 | 市原悦子 | 朝日新聞社 撮影者不明 | パブリックドメイン | Wikimedia Commons | [File:Etsuko Ichihara.jpg](https://commons.wikimedia.org/wiki/File:Etsuko_Ichihara.jpg) |
 | 市川太一 | numan ch-ヌーマンチャンネル-【公式】 | CC BY 3.0 | Wikimedia Commons | [File:Taichi Ichikawa.jpg](https://commons.wikimedia.org/wiki/File:Taichi_Ichikawa.jpg) |
 | 市村俊幸 | 産業経済新聞社 | パブリックドメイン | Wikimedia Commons | [File:Ichimura-Toshiyuki-1.jpg](https://commons.wikimedia.org/wiki/File:Ichimura-Toshiyuki-1.jpg) |
+| 市村正親 | Dick Thomas Johnson | CC BY 2.0 | Wikimedia Commons | [File:Ichimura Masachika from "The Man Who Invented Christmas" at Opening Ceremony of the Tokyo International Film Festival 2018 (43801626490).jpg](https://commons.wikimedia.org/wiki/File:Ichimura_Masachika_from_%22The_Man_Who_Invented_Christmas%22_at_Opening_Ceremony_of_the_Tokyo_International_Film_Festival_2018_%2843801626490%29.jpg) |
 | 帆世雄一 | numan ch-ヌーマンチャンネル-【公式】 | CC BY 3.0 | Wikimedia Commons | [File:Yuichi Hose from "Numatere" 3(2018-08-11).jpg](https://commons.wikimedia.org/wiki/File:Yuichi_Hose_from_%22Numatere%22_3%282018-08-11%29.jpg) |
 | 平井亜門 | Dick Thomas Johnson | CC BY 2.0 | Wikimedia Commons | [File:Hirai Amon from "Missing Child Videotape" at Red Carpet of the Tokyo International Film Festival 2024 (54577119407).jpg](https://commons.wikimedia.org/wiki/File:Hirai_Amon_from_%22Missing_Child_Videotape%22_at_Red_Carpet_of_the_Tokyo_International_Film_Festival_2024_%2854577119407%29.jpg) |
 | 平野綾 | Michael Ocampo | CC BY 2.5 | Wikimedia Commons | [File:FanimeCon 2019 127 (47956073941)(cropped).png](https://commons.wikimedia.org/wiki/File:FanimeCon_2019_127_%2847956073941%29%28cropped%29.png) |
@@ -869,6 +887,7 @@
 | 杉田智和 | 独立行政法人男女共同参画機構 | 公共データ利用規約1.0 | Wikimedia Commons | [File:Tomokazu Sugita Profile JGEPA.jpg](https://commons.wikimedia.org/wiki/File:Tomokazu_Sugita_Profile_JGEPA.jpg) |
 | 李勇 | Solomon203 | CC BY-SA 3.0 | Wikimedia Commons | [File:FF Taichung Li Yong 20131117.jpg](https://commons.wikimedia.org/wiki/File:FF_Taichung_Li_Yong_20131117.jpg) |
 | 村上喜紀 | numan ch-ヌーマンチャンネル-【公式】 | CC BY 3.0 | Wikimedia Commons | [File:Yoshiki Murakami from Numatere 1(2018-07-07).jpg](https://commons.wikimedia.org/wiki/File:Yoshiki_Murakami_from_Numatere_1%282018-07-07%29.jpg) |
+| 村上幸平 | バンダイ公式チャンネル (Bandai official channel) | CC BY 3.0 | Wikimedia Commons | [File:草加雅人役 村上幸平氏 が CSMカイザギアを触ってみた 2m18s.jpg](https://commons.wikimedia.org/wiki/File:%E8%8D%89%E5%8A%A0%E9%9B%85%E4%BA%BA%E5%BD%B9_%E6%9D%91%E4%B8%8A%E5%B9%B8%E5%B9%B3%E6%B0%8F_%E3%81%8C_CSM%E3%82%AB%E3%82%A4%E3%82%B6%E3%82%AE%E3%82%A2%E3%82%92%E8%A7%A6%E3%81%A3%E3%81%A6%E3%81%BF%E3%81%9F_2m18s.jpg) |
 | 来宮良子 | 日本放送出版協会 | パブリックドメイン | Wikimedia Commons | [File:Actress_Ryoko_Kinomiya_1955.png](https://commons.wikimedia.org/wiki/File:Actress_Ryoko_Kinomiya_1955.png) |
 | 東地宏樹 | Dick Thomas Johnson | CC BY 2.0 | Wikimedia Commons | [File:Touchi Hiroki from "PSYCHO-PASS Sinners of the System Case.1 & Case.2" at Opening Ceremony of the Tokyo International Film Festival 2018 (44894193284).jpg](https://commons.wikimedia.org/wiki/File:Touchi_Hiroki_from_%22PSYCHO-PASS_Sinners_of_the_System_Case.1_%26_Case.2%22_at_Opening_Ceremony_of_the_Tokyo_International_Film_Festival_2018_%2844894193284%29.jpg) |
 | 東山奈央 | @_Tayca_ | CC BY-SA 4.0 | Wikimedia Commons | [File:T-SPOOK 2016 Nao Toyama 2016.10.30.jpg](https://commons.wikimedia.org/wiki/File:T-SPOOK_2016_Nao_Toyama_2016.10.30.jpg) |
@@ -877,10 +896,12 @@
 | 松坂桃李 | nakashi | CC BY-SA 2.0 | Wikimedia Commons | [File:Winner's ceremony Tokyo yushun (Japanese derby) 2019 (47946102083) (cropped).jpg](https://commons.wikimedia.org/wiki/File:Winner%27s_ceremony_Tokyo_yushun_%28Japanese_derby%29_2019_%2847946102083%29_%28cropped%29.jpg) |
 | 松岡禎丞 | HoneyWorks OFFICIAL | CC BY 3.0 | Wikimedia Commons | [File:Matsuoka Yoshitsugu 2022.png](https://commons.wikimedia.org/wiki/File:Matsuoka_Yoshitsugu_2022.png) |
 | 松岡茉優 | Dick Thomas Johnson | CC BY 2.0 | Wikimedia Commons | [File:Matsuoka Mayu from "Tremble All You Want" at Opening Ceremony of the Tokyo International Film Festival 2017 (28423739169).jpg](https://commons.wikimedia.org/wiki/File:Matsuoka_Mayu_from_%22Tremble_All_You_Want%22_at_Opening_Ceremony_of_the_Tokyo_International_Film_Festival_2017_%2828423739169%29.jpg) |
+| 松平健 | Labrador | CC BY 3.0 | Wikimedia Commons | [File:Ken Matsudaira - 2016 Hikawa-jinja, Akasaka (cropped).jpg](https://commons.wikimedia.org/wiki/File:Ken_Matsudaira_-_2016_Hikawa-jinja%2C_Akasaka_%28cropped%29.jpg) |
 | 松本まりか | Dick Thomas Johnson | CC BY 2.0 | Wikimedia Commons | [File:Matsumoto Marika from "Same Old, Same Old" at Opening Ceremony of the Tokyo International Film Festival 2016 (33513971741).jpg](https://commons.wikimedia.org/wiki/File:Matsumoto_Marika_from_%22Same_Old%2C_Same_Old%22_at_Opening_Ceremony_of_the_Tokyo_International_Film_Festival_2016_%2833513971741%29.jpg) |
 | 松本梨香 | Macacaosapao | CC0 | Wikimedia Commons | [File:Rica Matsumoto in Brasilia 2023.jpg](https://commons.wikimedia.org/wiki/File:Rica_Matsumoto_in_Brasilia_2023.jpg) |
 | 松来未祐 | リバプール公式YouTubeチャンネル | CC BY 3.0 | Wikimedia Commons | [File:【阿澄佳奈・松来未祐】寝起きにポテトチップス あか【オープニング】.webm](https://commons.wikimedia.org/wiki/File:%E3%80%90%E9%98%BF%E6%BE%84%E4%BD%B3%E5%A5%88%E3%83%BB%E6%9D%BE%E6%9D%A5%E6%9C%AA%E7%A5%90%E3%80%91%E5%AF%9D%E8%B5%B7%E3%81%8D%E3%81%AB%E3%83%9D%E3%83%86%E3%83%88%E3%83%81%E3%83%83%E3%83%97%E3%82%B9_%E3%81%82%E3%81%8B%E3%80%90%E3%82%AA%E3%83%BC%E3%83%97%E3%83%8B%E3%83%B3%E3%82%B0%E3%80%91.webm) |
 | 松田トシ | 朝日新聞社 | パブリックドメイン | Wikimedia Commons | [File:Matsuda Toshi.JPG](https://commons.wikimedia.org/wiki/File:Matsuda_Toshi.JPG) |
+| 松重豊 | Dick Thomas Johnson | CC BY 2.0 | Wikimedia Commons | [File:Matsushige Yutaka from "The Solitary Gourmet" at Red Carpet of the Tokyo International Film Festival 2024 (54578101085).jpg](https://commons.wikimedia.org/wiki/File:Matsushige_Yutaka_from_%22The_Solitary_Gourmet%22_at_Red_Carpet_of_the_Tokyo_International_Film_Festival_2024_%2854578101085%29.jpg) |
 | 松風雅也 | Michael Ocampo | CC BY 2.0 | Wikimedia Commons | [File:FanimeCon 2016 (Masaya Matsukaze).jpg](https://commons.wikimedia.org/wiki/File:FanimeCon_2016_%28Masaya_Matsukaze%29.jpg) |
 | 林保全 | Matthaeus | CC BY-SA 2.5 | Wikimedia Commons | [File:Tōru Furuya and Lam Pou Chuen in ACHK 20060728.jpg](https://commons.wikimedia.org/wiki/File:T%C5%8Dru_Furuya_and_Lam_Pou_Chuen_in_ACHK_20060728.jpg) |
 | 林勇 | Cpl. Jonathan Delgado | パブリックドメイン | Wikimedia Commons | [File:Yū Hayashi Comic Con Okinawa 2022 (cropped).jpg](https://commons.wikimedia.org/wiki/File:Y%C5%AB_Hayashi_Comic_Con_Okinawa_2022_%28cropped%29.jpg) |
@@ -918,6 +939,8 @@
 | 橘美來 | 任天堂株式会社 | CC BY-SA 4.0 | Wikimedia Commons | [File:Tachibana_Mirai.jpg](https://commons.wikimedia.org/wiki/File:Tachibana_Mirai.jpg) |
 | 櫻井孝宏 | Dick Thomas Johnson | CC BY 2.0 | Wikimedia Commons | [File:Sakurai Takahiro from "GODZILLA The Planet Eater" at Opening Ceremony of the Tokyo International Film Festival 2018 (45619365971).jpg](https://commons.wikimedia.org/wiki/File:Sakurai_Takahiro_from_%22GODZILLA_The_Planet_Eater%22_at_Opening_Ceremony_of_the_Tokyo_International_Film_Festival_2018_%2845619365971%29.jpg) |
 | 櫻川めぐ | hirune5656 | CC BY 3.0 | Wikimedia Commons | [File:櫻川めぐ.png](https://commons.wikimedia.org/wiki/File:%E6%AB%BB%E5%B7%9D%E3%82%81%E3%81%90.png) |
+| 武田航平 | Dick Thomas Johnson | CC BY 2.0 | Wikimedia Commons | [File:Takeda Kouhei (cropped).jpg](https://commons.wikimedia.org/wiki/File:Takeda_Kouhei_%28cropped%29.jpg) |
+| 水木一郎 | Georges Seguin (Okki) | CC BY-SA 3.0 | Wikimedia Commons | [File:Ichiro Mizuki 20070706 Japan Expo 03.jpg](https://commons.wikimedia.org/wiki/File:Ichiro_Mizuki_20070706_Japan_Expo_03.jpg) |
 | 水樹奈々 | KniBaron | CC BY 2.0 | Wikimedia Commons | [File:Nana Mizuki 2018-2.jpg](https://commons.wikimedia.org/wiki/File:Nana_Mizuki_2018-2.jpg) |
 | 永井一郎 | 芸能春秋社『タレント名鑑』 | パブリックドメイン | Wikimedia Commons | [File:永井一郎.png](https://commons.wikimedia.org/wiki/File:%E6%B0%B8%E4%BA%95%E4%B8%80%E9%83%8E.png) |
 | 永塚拓馬 | numan ch-ヌーマンチャンネル-【公式】 | CC BY 3.0 | Wikimedia Commons | [File:永塚拓馬さん撮り下ろしコメント動画【numan】沼落ち5秒前！－声優編第28回－.webm](https://commons.wikimedia.org/wiki/File:%E6%B0%B8%E5%A1%9A%E6%8B%93%E9%A6%AC%E3%81%95%E3%82%93%E6%92%AE%E3%82%8A%E4%B8%8B%E3%82%8D%E3%81%97%E3%82%B3%E3%83%A1%E3%83%B3%E3%83%88%E5%8B%95%E7%94%BB%E3%80%90numan%E3%80%91%E6%B2%BC%E8%90%BD%E3%81%A15%E7%A7%92%E5%89%8D%EF%BC%81%EF%BC%8D%E5%A3%B0%E5%84%AA%E7%B7%A8%E7%AC%AC28%E5%9B%9E%EF%BC%8D.webm) |
@@ -944,6 +967,7 @@
 | 清水ミチコ | 文部科学省 | 政府標準利用規約2.0 | Wikimedia Commons | [File:Michiko Shimizu 20260317-1.jpg](https://commons.wikimedia.org/wiki/File:Michiko_Shimizu_20260317-1.jpg) |
 | 清水愛 | minu2 | CC BY-SA 4.0 | Wikimedia Commons | [File:20160522 Ai Shimizu at Akagi Kronenberg.jpg](https://commons.wikimedia.org/wiki/File:20160522_Ai_Shimizu_at_Akagi_Kronenberg.jpg) |
 | 渕上舞 | Dick Thomas Johnson | CC BY 2.0 | Wikimedia Commons | [File:Mai Fuchigami at 26th Tokyo International Film Festival DOKIDOKI PRETTY CURE! THE MOVIE (cropped).jpg](https://commons.wikimedia.org/wiki/File:Mai_Fuchigami_at_26th_Tokyo_International_Film_Festival_DOKIDOKI_PRETTY_CURE%21_THE_MOVIE_%28cropped%29.jpg) |
+| 渡洋史 | Macacaosapao | CC0 | Wikimedia Commons | [File:Anime Summit Hiroshi Watari.jpg](https://commons.wikimedia.org/wiki/File:Anime_Summit_Hiroshi_Watari.jpg) |
 | 渡辺紘 | numan ch-ヌーマンチャンネル-【公式】 | CC BY 3.0 | Wikimedia Commons | [File:Hiroshi Watanabe 20181226.jpg](https://commons.wikimedia.org/wiki/File:Hiroshi_Watanabe_20181226.jpg) |
 | 渡辺美佐 | TrashKing01 | CC0 | Wikimedia Commons | [File:Misa Watanabe AWA.jpg](https://commons.wikimedia.org/wiki/File:Misa_Watanabe_AWA.jpg) |
 | 渡辺美佐子 | 毎日新聞社『毎日グラフ』1956年 | パブリックドメイン | Wikimedia Commons | [File:Misako Watanabe 01.jpg](https://commons.wikimedia.org/wiki/File:Misako_Watanabe_01.jpg) |
@@ -968,6 +992,7 @@
 | 睦五朗 | 芸能春秋社『タレント名鑑 第1』 | パブリックドメイン | Wikimedia Commons | [File:睦五郎.png](https://commons.wikimedia.org/wiki/File:%E7%9D%A6%E4%BA%94%E9%83%8E.png) |
 | 矢田稔 | Corpse Reviver | CC BY 3.0 | Wikimedia Commons | [File:Minoru Yada Oc09 1.JPG](https://commons.wikimedia.org/wiki/File:Minoru_Yada_Oc09_1.JPG) |
 | 石井孝英 | numan ch-ヌーマンチャンネル-【公式】 | CC BY 3.0 | Wikimedia Commons | [File:石井孝英さん撮り下ろしコメント動画【numan】沼落ち5秒前！－声優編第25回－.webm](https://commons.wikimedia.org/wiki/File:%E7%9F%B3%E4%BA%95%E5%AD%9D%E8%8B%B1%E3%81%95%E3%82%93%E6%92%AE%E3%82%8A%E4%B8%8B%E3%82%8D%E3%81%97%E3%82%B3%E3%83%A1%E3%83%B3%E3%83%88%E5%8B%95%E7%94%BB%E3%80%90numan%E3%80%91%E6%B2%BC%E8%90%BD%E3%81%A15%E7%A7%92%E5%89%8D%EF%BC%81%EF%BC%8D%E5%A3%B0%E5%84%AA%E7%B7%A8%E7%AC%AC25%E5%9B%9E%EF%BC%8D.webm) |
+| 石原慎一 | Matheus Misumoto from Santos, Brasil | CC BY 2.0 | Wikimedia Commons | [File:Shinichi Ishihara live in Brazil.jpg](https://commons.wikimedia.org/wiki/File:Shinichi_Ishihara_live_in_Brazil.jpg) |
 | 石川由依 | Dick Thomas Johnson | CC BY 2.0 | Wikimedia Commons | [File:Jurassic World Fallen Kingdom Japan Premiere Red Carpet Ishikawa Yui (43101892301).jpg](https://commons.wikimedia.org/wiki/File:Jurassic_World_Fallen_Kingdom_Japan_Premiere_Red_Carpet_Ishikawa_Yui_%2843101892301%29.jpg) |
 | 石川英郎 | Michael Ocampo | CC BY 2.0 | Wikimedia Commons | [File:FanimeCon 2017 126 Hideo Ishikawa.jpg](https://commons.wikimedia.org/wiki/File:FanimeCon_2017_126_Hideo_Ishikawa.jpg) |
 | 石濱朗 | 朝日新聞社 | パブリックドメイン | Wikimedia Commons | [File:Akira Ishihama 1955 Scan10008 160707.jpg](https://commons.wikimedia.org/wiki/File:Akira_Ishihama_1955_Scan10008_160707.jpg) |
@@ -984,12 +1009,14 @@
 | 秋山絵理 | えくふら | CC BY 3.0 | Wikimedia Commons | [File:【声優対談】小西克幸×秋山絵理！モンストの好きなキャラは？オーディションの裏話！？【サシ飲み えく☆ふら】.webm](https://commons.wikimedia.org/wiki/File:%E3%80%90%E5%A3%B0%E5%84%AA%E5%AF%BE%E8%AB%87%E3%80%91%E5%B0%8F%E8%A5%BF%E5%85%8B%E5%B9%B8%C3%97%E7%A7%8B%E5%B1%B1%E7%B5%B5%E7%90%86%EF%BC%81%E3%83%A2%E3%83%B3%E3%82%B9%E3%83%88%E3%81%AE%E5%A5%BD%E3%81%8D%E3%81%AA%E3%82%AD%E3%83%A3%E3%83%A9%E3%81%AF%EF%BC%9F%E3%82%AA%E3%83%BC%E3%83%87%E3%82%A3%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%AE%E8%A3%8F%E8%A9%B1%EF%BC%81%EF%BC%9F%E3%80%90%E3%82%B5%E3%82%B7%E9%A3%B2%E3%81%BF_%E3%81%88%E3%81%8F%E2%98%86%E3%81%B5%E3%82%89%E3%80%91.webm) |
 | 秦佐和子 | ファンキルチャンネル | CC BY 3.0 | Wikimedia Commons | [File:【熱血ファンキル塾 -1】開講決定！いきなりの課題はユニットLv.90！53s 秦佐和子.jpg](https://commons.wikimedia.org/wiki/File:%E3%80%90%E7%86%B1%E8%A1%80%E3%83%95%E3%82%A1%E3%83%B3%E3%82%AD%E3%83%AB%E5%A1%BE_-1%E3%80%91%E9%96%8B%E8%AC%9B%E6%B1%BA%E5%AE%9A%EF%BC%81%E3%81%84%E3%81%8D%E3%81%AA%E3%82%8A%E3%81%AE%E8%AA%B2%E9%A1%8C%E3%81%AF%E3%83%A6%E3%83%8B%E3%83%83%E3%83%88Lv.90%EF%BC%8153s_%E7%A7%A6%E4%BD%90%E5%92%8C%E5%AD%90.jpg) |
 | 稲田徹 | 古原靖久TV | CC BY 3.0 | YouTube | [【全スーパー戦隊大投票】声優 稲田徹さんとデカマスター5位を考察！「悔しい！」稲田さんが負けたくなかった相手とは？](https://www.youtube.com/watch?v=uWXZzIAcK3Y) |
+| 窪塚俊介 | Dick Thomas Johnson | CC BY 2.0 | Wikimedia Commons | [File:Kubozuka Shunsuke from "HANAGATAMI" at Opening Ceremony of the Tokyo International Film Festival 2017 (25332082907).jpg](https://commons.wikimedia.org/wiki/File:Kubozuka_Shunsuke_from_%22HANAGATAMI%22_at_Opening_Ceremony_of_the_Tokyo_International_Film_Festival_2017_%2825332082907%29.jpg) |
 | 立花日菜 | nagi usano | CC BY 4.0 | Wikimedia Commons | [File:Hina Tachibana.jpg](https://commons.wikimedia.org/wiki/File:Hina_Tachibana.jpg) |
 | 立花理香 | Sakuraikubuki | CC BY-SA 4.0 | Wikimedia Commons | [File:立花理香20121027.jpg](https://commons.wikimedia.org/wiki/File:%E7%AB%8B%E8%8A%B1%E7%90%86%E9%A6%9920121027.jpg) |
 | 竹下景子 | 内閣府 | 政府標準利用規約2.0 | Wikimedia Commons | [File:竹下景子.jpg](https://commons.wikimedia.org/wiki/File:%E7%AB%B9%E4%B8%8B%E6%99%AF%E5%AD%90.jpg) |
 | 竹中直人 | Hu Bing | CC BY 3.0 | Wikimedia Commons | [File:Naoto Takenaka (crop).jpg](https://commons.wikimedia.org/wiki/File:Naoto_Takenaka_%28crop%29.jpg) |
 | 竹内結子 | Dick Thomas Johnson | CC BY 2.0 | Wikimedia Commons | [File:Takeuchi Yuko "The Inerasable" at Opening Ceremony of the 28th Tokyo International Film Festival (22417547052).jpg](https://commons.wikimedia.org/wiki/File:Takeuchi_Yuko_%22The_Inerasable%22_at_Opening_Ceremony_of_the_28th_Tokyo_International_Film_Festival_%2822417547052%29.jpg) |
 | 竹内順子 |  | CC BY-SA 3.0 | Wikimedia Commons | [File:Junko Takeuchi - Dimanche - Japan Expo 2013 - P1670498.jpg](https://commons.wikimedia.org/wiki/File:Junko_Takeuchi_-_Dimanche_-_Japan_Expo_2013_-_P1670498.jpg) |
+| 筒井巧 | Macacaosapao | CC0 | Wikimedia Commons | [File:Takumi Tsutsui at World Pop Festival in São Paulo, Brazil.jpg](https://commons.wikimedia.org/wiki/File:Takumi_Tsutsui_at_World_Pop_Festival_in_S%C3%A3o_Paulo%2C_Brazil.jpg) |
 | 納谷悟朗 | 芸能春秋社『タレント名鑑』 | パブリックドメイン | Wikimedia Commons | [File:納谷悟朗.png](https://commons.wikimedia.org/wiki/File:%E7%B4%8D%E8%B0%B7%E6%82%9F%E6%9C%97.png) |
 | 細谷佳正 | Dick Thomas Johnson | CC BY 2.0 | Wikimedia Commons | [File:Hosokawa Yoshimasa from "Komada -A Whisky Family-" at Red Carpet of the Tokyo International Film Festival 2023 (53348308018).jpg](https://commons.wikimedia.org/wiki/File:Hosokawa_Yoshimasa_from_%22Komada_-A_Whisky_Family-%22_at_Red_Carpet_of_the_Tokyo_International_Film_Festival_2023_%2853348308018%29.jpg) |
 | 綾瀬はるか | Dick Thomas Johnson | CC BY 2.0 | Wikimedia Commons | [File:Ayase Haruka from "Route29" at Red Carpet of the Tokyo International Film Festival 2024 (54576966862).jpg](https://commons.wikimedia.org/wiki/File:Ayase_Haruka_from_%22Route29%22_at_Red_Carpet_of_the_Tokyo_International_Film_Festival_2024_%2854576966862%29.jpg) |
@@ -1011,6 +1038,7 @@
 | 茅原実里 | Splouge | CC BY-SA 3.0 | Wikimedia Commons | [File:Minori-Chihara-Animelo-Summer-Live-2011-08-27-21-41.jpg](https://commons.wikimedia.org/wiki/File:Minori-Chihara-Animelo-Summer-Live-2011-08-27-21-41.jpg) |
 | 草尾毅 | Saitama, Japan | CC BY 2.0 | Wikimedia Commons | [File:Takeshi Kusao.jpg](https://commons.wikimedia.org/wiki/File:Takeshi_Kusao.jpg) |
 | 草笛光子 | 朝日新聞社 | パブリックドメイン | Wikimedia Commons | [File:Kusabue Mitsuko.jpg](https://commons.wikimedia.org/wiki/File:Kusabue_Mitsuko.jpg) |
+| 荻野可鈴 | 楽遊チャンネル～楽遊アイドル編集部FINDS with 営業部apo～ | CC BY 3.0 | Wikimedia Commons | [File:荻野可鈴.png](https://commons.wikimedia.org/wiki/File:%E8%8D%BB%E9%87%8E%E5%8F%AF%E9%88%B4.png) |
 | 菅原謙次 | 産業経済新聞社『サンケイグラフ』1954年 | パブリックドメイン | Wikimedia Commons | [File:Sugawara-Kenji-1.jpg](https://commons.wikimedia.org/wiki/File:Sugawara-Kenji-1.jpg) |
 | 菊地由美 | włodi | CC BY-SA 2.0 | Wikimedia Commons | [File:Yumi Kikuchi, MGS4 (1296450116).jpg](https://commons.wikimedia.org/wiki/File:Yumi_Kikuchi%2C_MGS4_%281296450116%29.jpg) |
 | 菊地美香 | MekkongHero | CC0 | Wikimedia Commons | [File:Mika Kikuchi in Vietnam (capture cropped).jpg](https://commons.wikimedia.org/wiki/File:Mika_Kikuchi_in_Vietnam_%28capture_cropped%29.jpg) |
@@ -1029,6 +1057,8 @@
 | 西川貴教 | 環境省 | 政府標準利用規約2.0 | Wikimedia Commons | [File:環境省エコジン【インタビュー】西川貴教1 (cropped).jpg](https://commons.wikimedia.org/wiki/File:%E7%92%B0%E5%A2%83%E7%9C%81%E3%82%A8%E3%82%B3%E3%82%B8%E3%83%B3%E3%80%90%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%93%E3%83%A5%E3%83%BC%E3%80%91%E8%A5%BF%E5%B7%9D%E8%B2%B4%E6%95%991_%28cropped%29.jpg) |
 | 西明日香 | fukapon | CC BY 2.0 | Wikimedia Commons | [File:PC DIY SHOP FreeT 発売記念イベント 西明日香さん 2.jpg](https://commons.wikimedia.org/wiki/File:PC_DIY_SHOP_FreeT_%E7%99%BA%E5%A3%B2%E8%A8%98%E5%BF%B5%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88_%E8%A5%BF%E6%98%8E%E6%97%A5%E9%A6%99%E3%81%95%E3%82%93_2.jpg) |
 | 西本りみ | hirune5656 | CC BY 3.0 | Wikimedia Commons | [File:西本りみ.png](https://commons.wikimedia.org/wiki/File:%E8%A5%BF%E6%9C%AC%E3%82%8A%E3%81%BF.png) |
+| 西村晃 | 主婦と生活社 撮影者不明 | パブリックドメイン | Wikimedia Commons | [File:Nishimura Kou.jpg](https://commons.wikimedia.org/wiki/File:Nishimura_Kou.jpg) |
+| 西田健 | 西田健 | CC BY-SA 3.0 | Wikimedia Commons | [File:Nishida-1.jpg](https://commons.wikimedia.org/wiki/File:Nishida-1.jpg) |
 | 西田敏行 | 文部科学省 | 政府標準利用規約2.0 | Wikimedia Commons | [File:Toshiyuki Nishida cropped 3 Toshiyuki Nishida 20180511.jpg](https://commons.wikimedia.org/wiki/File:Toshiyuki_Nishida_cropped_3_Toshiyuki_Nishida_20180511.jpg) |
 | 西田望見 | Dick Thomas Johnson | CC BY 2.0 | Wikimedia Commons | [File:T-SPOOK-2016-Nozomi-Nishida-2016.10.30.jpg](https://commons.wikimedia.org/wiki/File:T-SPOOK-2016-Nozomi-Nishida-2016.10.30.jpg) |
 | 諏訪彩花 | AbemaTVアニメch【公式】 | CC BY 3.0 | Wikimedia Commons | [File:諏訪彩花さんアニ雑団初登場！松井恵理子、松嵜麗と”声優あるある”で大はしゃぎ！｜松井恵理子・松嵜麗の声優アニ雑団♯108｜毎週火曜よる9時から生放送！.webm](https://commons.wikimedia.org/wiki/File:%E8%AB%8F%E8%A8%AA%E5%BD%A9%E8%8A%B1%E3%81%95%E3%82%93%E3%82%A2%E3%83%8B%E9%9B%91%E5%9B%A3%E5%88%9D%E7%99%BB%E5%A0%B4%EF%BC%81%E6%9D%BE%E4%BA%95%E6%81%B5%E7%90%86%E5%AD%90%E3%80%81%E6%9D%BE%E5%B5%9C%E9%BA%97%E3%81%A8%E2%80%9D%E5%A3%B0%E5%84%AA%E3%81%82%E3%82%8B%E3%81%82%E3%82%8B%E2%80%9D%E3%81%A7%E5%A4%A7%E3%81%AF%E3%81%97%E3%82%83%E3%81%8E%EF%BC%81%EF%BD%9C%E6%9D%BE%E4%BA%95%E6%81%B5%E7%90%86%E5%AD%90%E3%83%BB%E6%9D%BE%E5%B5%9C%E9%BA%97%E3%81%AE%E5%A3%B0%E5%84%AA%E3%82%A2%E3%83%8B%E9%9B%91%E5%9B%A3%E2%99%AF108%EF%BD%9C%E6%AF%8E%E9%80%B1%E7%81%AB%E6%9B%9C%E3%82%88%E3%82%8B9%E6%99%82%E3%81%8B%E3%82%89%E7%94%9F%E6%94%BE%E9%80%81%EF%BC%81.webm) |
@@ -1109,7 +1139,7 @@
 
 ## アニメーション制作会社のロゴ（Studio logos）
 
-制作会社のロゴは、多くの会社が商標として登録・使用しているため、**商標権に配慮して掲載していません**。社名は各社の商号・商標です。カードの図柄（色と頭文字）は、このゲームが作ったものです。
+制作会社のロゴは、各社が自社を表すしるし（商標）として使っているものです。商標の権利がないと確かめられた会社はないため、**ロゴはすべての会社で掲載していません**（ロゴの画像はゲームのデータにも入っていません）。社名は各社の商号・商標です。カードの図柄（色と頭文字）は、このゲームが作ったものです。社屋の写真は、会社のロゴや看板が大きく写っていないものだけを使っています。
 
 ## アニメーション制作会社の社屋の写真（Studio building photos）
 
