@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="description" content="実在の声優 3,149人をカードで集める、無料のブラウザゲーム。PRIMEカード740枚・アニメ制作会社545社・ユニット297組。非公式のファンサイトです。">
-<link rel="canonical" href="https://holofan5.github.io/Seiyu-Gacha/">
+<link rel="canonical" href="https://holofan5.github.io/Seiyu-Gacha-/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="声優ガチャ">
 <meta property="og:title" content="声優ガチャ">
 <meta property="og:description" content="実在の声優 3,149人をカードで集める、無料のブラウザゲーム。PRIMEカード740枚・アニメ制作会社545社・ユニット297組。非公式のファンサイトです。">
-<meta property="og:url" content="https://holofan5.github.io/Seiyu-Gacha/">
-<meta property="og:image" content="https://holofan5.github.io/Seiyu-Gacha/ogp.jpg">
+<meta property="og:url" content="https://holofan5.github.io/Seiyu-Gacha-/">
+<meta property="og:image" content="https://holofan5.github.io/Seiyu-Gacha-/ogp.jpg">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="2400">
 <meta property="og:image:height" content="1260">
@@ -19,7 +19,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="声優ガチャ">
 <meta name="twitter:description" content="実在の声優 3,149人をカードで集める、無料のブラウザゲーム。PRIMEカード740枚・アニメ制作会社545社・ユニット297組。非公式のファンサイトです。">
-<meta name="twitter:image" content="https://holofan5.github.io/Seiyu-Gacha/ogp.jpg">
+<meta name="twitter:image" content="https://holofan5.github.io/Seiyu-Gacha-/ogp.jpg">
 <meta name="twitter:image:alt" content="声優ガチャ　実在の声優 3,149人をカードで集めよう。">
 <title>声優ガチャ</title>
 <meta name="claude:viewport-fit-sides" content="cover">
@@ -384,6 +384,17 @@ body.quake .lrfx .ttl{animation:lrquake .1s linear 8}
 .sphoto img{width:100%;max-width:280px;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:10px;border:1px solid var(--line);display:block}
 .slogo figcaption,.sphoto figcaption{font-size:11px;line-height:1.45;color:var(--mute);overflow-wrap:anywhere}
 .slogo figcaption a,.sphoto figcaption a{color:inherit;text-decoration:underline;text-underline-offset:2px}
+/* 開発者モード（V1.58・隠し） */
+.devp{max-width:560px}
+.devp h4{margin:6px 0 0;font-size:15px}
+.devg{display:grid;grid-template-columns:repeat(auto-fill,minmax(112px,1fr));gap:6px}
+.devg label{display:flex;align-items:center;gap:6px;font-size:13px;color:var(--mute)}
+.devg label b{min-width:2.6em;white-space:nowrap;color:var(--ink)}
+.devg input{width:100%;min-width:0;padding:6px 8px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:600 14px/1.2 "Zen Kaku Gothic New",sans-serif}
+.devb{display:flex;flex-wrap:wrap;gap:6px}
+.devb button{padding:8px 12px;border-radius:999px;border:1px solid var(--line);background:color-mix(in srgb,var(--bg2) 70%,#fff 4%);color:var(--ink);font-size:13px;font-weight:700}
+.devb button.arm{border-color:var(--acc);background:color-mix(in srgb,var(--acc) 22%,var(--bg2))}
+.devp .devmsg{min-height:1.4em;color:var(--gold)}
 .panel p.udesc{font-size:14px;line-height:1.7;margin:4px 0 10px;text-align:left}
 .panel p.snote{font-size:12px;line-height:1.6}
 
@@ -450,7 +461,7 @@ html.mopen{overflow:hidden}
 </style>
 
 <header><div class="wrap hd">
-  <h1>声優ガチャ <span class="onair">ON AIR</span> <span class="ver" id="ver">V1.55</span></h1>
+  <h1>声優ガチャ <span class="onair">ON AIR</span> <span class="ver" id="ver">V1.58</span></h1>
   <div class="stats"><span>ガチャ <b id="stPacks">0</b> 回</span><span>累計 <b id="stPulls">0</b> 枚</span><span>図鑑 <b id="stDex">0</b>/<b id="stAll">0</b></span><span>LR <b id="stLR">0</b> 枚</span><span>pt <b id="stPt">0</b></span><span>実績 <b id="stAch">0</b>/<b id="stAchAll">0</b></span></div>
   <nav class="tabs" role="tablist">
     <button class="tab" id="tabPack" role="tab" aria-selected="true">パック</button>
@@ -565,7 +576,7 @@ html.mopen{overflow:hidden}
   <div class="dexhead"><h2>お知らせ</h2><div class="prog"><p id="newsTxt"></p></div></div>
   <div class="news" id="newsList"></div>
 </main>
-<footer class="credit"><p class="unoff">このサイトは、掲載している声優・所属事務所・アニメーション制作会社・作品の権利者とは関係のない、非公式のファンサイトです。</p>Created by holofan5<div class="legal"><button type="button" id="btnHowto">遊び方</button><span aria-hidden="true">・</span><button type="button" id="btnAbout">このサイトについて</button><span aria-hidden="true">・</span><button type="button" id="btnTerms">利用規約</button><span aria-hidden="true">・</span><button type="button" id="btnPolicy">プライバシーポリシー</button><span aria-hidden="true">・</span><span>V1.55</span></div></footer>
+<footer class="credit"><p class="unoff">このサイトは、掲載している声優・所属事務所・アニメーション制作会社・作品の権利者とは関係のない、非公式のファンサイトです。</p>Created by holofan5<div class="legal"><button type="button" id="btnHowto">遊び方</button><span aria-hidden="true">・</span><button type="button" id="btnAbout">このサイトについて</button><span aria-hidden="true">・</span><button type="button" id="btnTerms">利用規約</button><span aria-hidden="true">・</span><button type="button" id="btnPolicy">プライバシーポリシー</button><span aria-hidden="true">・</span><span id="verF">V1.58</span></div></footer>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <div class="modal" id="modal" hidden></div>
 
@@ -591,7 +602,7 @@ LR|水樹奈々|1980||StarCrew|魔法少女リリカルなのは（フェイト�
 LR|花澤香菜|1989||大沢事務所|〈物語〉シリーズ（千石撫子）;PSYCHO-PASS（常守朱）;五等分の花嫁（中野一花）
 LR|釘宮理恵|1979||アイムエンタープライズ|灼眼のシャナ（シャナ）;とらドラ！（逢坂大河）;鋼の錬金術師（アルフォンス）
 LR|池田秀一|1949||東京俳優生活協同組合|機動戦士ガンダム（シャア・アズナブル）;名探偵コナン（赤井秀一）
-LR|大山のぶ代|1933|2024|アクターズ・セブン|ドラえもん（ドラえもん・1979〜2005）;ダンガンロンパ（モノクマ）
+LR|大山のぶ代|1933|2024|アクターズセブン|ドラえもん（ドラえもん・1979〜2005）;ダンガンロンパ（モノクマ）
 LR|永井一郎|1931|2014|青二プロダクション|サザエさん（磯野波平）;機動戦士ガンダム（ナレーション）;うる星やつら（錯乱坊）
 LR|山田康雄|1932|1995|テアトル・エコー|ルパン三世（ルパン三世・初代）;クリント・イーストウッド 吹替
 LR|戸田恵子|1957||ルックアップ|それいけ！アンパンマン（アンパンマン）;ゲゲゲの鬼太郎・第3期（鬼太郎）
@@ -1172,7 +1183,7 @@ SR|高乃麗|1961||リマックス|サクラ大戦（マリア・タチバナ）
 SR|玉川砂記子|1962||シグマ・セブン|逮捕しちゃうぞ（辻本夏実）;攻殻機動隊 S.A.C.（タチコマ）
 SR|氷上恭子|1969||マウスプロモーション|愛天使伝説ウェディングピーチ（花咲ももこ）;デ・ジ・キャラット（ラ・ビ・アン・ローズ）
 SR|KENN|1982||Zynchro|遊☆戯☆王デュエルモンスターズGX（遊城十代）
-SR|蒼井翔太|1987||株式会社S|うたの☆プリンスさまっ♪（美風藍）;ツキウタ。（水無月涙）
+SR|蒼井翔太|1987||フリー|うたの☆プリンスさまっ♪（美風藍）;ツキウタ。（水無月涙）
 SR|畠中祐|1994||賢プロダクション|遊☆戯☆王ZEXAL（九十九遊馬）;僕のヒーローアカデミア（上鳴電気）
 SR|進藤尚美|1972||青二プロダクション|機動戦士ガンダムSEED（カガリ・ユラ・アスハ）
 SR|寺崎裕香|1983||賢プロダクション|機動戦士ガンダム 鉄血のオルフェンズ（クーデリア・藍那・バーンスタイン）;イナズマイレブンGO（松風天馬）
@@ -2362,7 +2373,7 @@ R|栗林みな実|1976||株式会社クラウドナイン|君が望む永遠（�
 R|佐々木るん|1956||フリー|超時空世紀オーガス（ミムジィ）;クラッシャージョウ（アルフィン）
 R|北林谷栄|1911|2010|劇団民藝（最終所属）|となりのトトロ（カンタのばあちゃん）;眠れる森の美女 1960年日本語版（マレフィセント）
 R|北村匠海|1997||スターダストプロモーション|HELLO WORLD（堅書直実）;ぼくらの7日間戦争（鈴原守）
-R|西島秀俊|1971||フリーランス|風立ちぬ（本庄）
+R|西島秀俊|1971||フリー|風立ちぬ（本庄）
 R|宮川一朗太|1966||グリーンメディア|ファミリータイズ 吹き替え（アレックス・P・キートン）;スピン・シティ 吹き替え（マイク・フラハティ）
 R|福田公子|1932|||美女と野獣 吹き替え（ポット夫人）;王様の剣 吹き替え（マダム・ミム）
 R|鈴木梨央|2005||ジョビィキッズプロダクション|どろろ〈2019年版〉（どろろ）;遊☆戯☆王SEVENS（安立ミミ）
@@ -2385,7 +2396,7 @@ R|竹下景子|1953||アイ・バーグマン|火の鳥2772 愛のコスモゾ�
 R|宮沢りえ|1973||MOSS|火の鳥 エデンの宙（ロミ）;死者の書（藤原南家の郎女）
 R|深田恭子|1982||ホリプロ|豆富小僧（豆富小僧）;アリス・イン・ワンダーランド 吹き替え（白の女王）
 R|上戸彩|1985||オスカープロモーション|ピアノの森（一ノ瀬海）;ローグギャラクシー（キサラ）
-R|満島ひかり|1985||フリーランス|ONE PIECE FILM GOLD（カリーナ）;アイラブみー（みー）
+R|満島ひかり|1985||フリー|ONE PIECE FILM GOLD（カリーナ）;アイラブみー（みー）
 R|染谷将太|1992||トイズファクトリー|バケモノの子（九太・青年期）;おおかみこどもの雨と雪（田辺先生）
 R|吉沢亮|1994||アミューズ|空の青さを知る人よ（金室慎之介／しんの）;僕のヒーローアカデミア THE MOVIE ワールド ヒーローズ ミッション（ロディ・ソウル）
 R|浜辺美波|2000||東宝芸能|HELLO WORLD（一行瑠璃）;ONE PIECE 〜ハートオブゴールド〜（ミスキナ・オルガ）
@@ -2395,7 +2406,7 @@ R|役所広司|1956||ワイ・ケイ事務所|バケモノの子（熊徹）;未
 R|松坂桃李|1988||トップコート|パディントン 吹き替え（パディントン）;HELLO WORLD（カタガキナオミ）
 R|北川景子|1986||スターダストプロモーション|マジック・ツリーハウス（ジャック）;劇場版 美少女戦士セーラームーンCosmos（セーラーコスモス）
 R|草笛光子|1933||草琇舎|アガサ・クリスティー ミス・マープル2・3 吹き替え（ミス・マープル）;雪の女王〈2005年〉（アマンダ）
-R|黒木華|1990||フリーランス|おおかみこどもの雨と雪（雪・少女期）;バケモノの子（一郎彦・少年期）
+R|黒木華|1990||フリー|おおかみこどもの雨と雪（雪・少女期）;バケモノの子（一郎彦・少年期）
 R|成田凌|1993||ソニー・ミュージックアーティスツ|君の名は。（勅使河原克彦）;天気の子（勅使河原克彦）
 R|ブレット・イワン|1982|||ミッキーマウス（2009〜2013年）;キングダム ハーツ バース バイ スリープ 英語版（ミッキーマウス）|アメリカ
 R|クリスティーン・マリー・カバノス|1988|||けいおん! 英語版（中野梓）;侵略!イカ娘 英語版（イカ娘）|アメリカ
@@ -2585,7 +2596,7 @@ UC|白石稔|1978||アクセント|らき☆すた（白石みのる）
 UC|加藤渉|1997||フリー|怪獣8号（市川レノ）;ダンジョン飯（カブルー）
 UC|江越彬紀|1988||東京俳優生活協同組合|スキップとローファー（志摩聡介）
 UC|藤真秀|1965||三木プロダクション|007シリーズ 吹替（ジェームズ・ボンド／ダニエル・クレイグ）;SAKAMOTO DAYS（四ツ村）
-UC|佐藤せつじ|1974||演劇集団円|∀ガンダム（ジョゼフ・ヨット）
+UC|佐藤せつじ|1974||演劇集団 円|∀ガンダム（ジョゼフ・ヨット）
 UC|浦山迅|1956||プロダクション・タンク|神の雫（土肥ロベール）;インサイド・ヘッド 吹替（イカリ）
 UC|岸祐二|1970||キューブ|クラッシュ・バンディクー4 さくれつ！魔神パワー（クランチ・バンディクー）
 UC|伊藤昌弘|1992||響|ARGONAVIS（七星蓮）;ぼくたちのリメイク（橋場恭也）
@@ -2696,7 +2707,7 @@ UC|薄井友里|||アイムエンタープライズ|学園アイドルマスタ�
 UC|米澤茜|1998||プラチナムプロダクション|BanG Dream! Ave Mujica（祐天寺にゃむ）
 UC|小原莉子|1990||フリー|BanG Dream!（朝日六花）;神田川JET GIRLS（蒼井ミサ）
 UC|夏芽|1986||フリー（ワンダースペースと業務提携）|BanG Dream!（佐藤ますき／マスキング）
-UC|倉知玲鳳|1997||S|BanG Dream!（パレオ）;D4DJ（清水絵空）
+UC|倉知玲鳳|1997||フリー|BanG Dream!（パレオ）;D4DJ（清水絵空）
 UC|加藤里保菜|1995||ギャラクシープロモーション|D4DJ（青柳椿）
 UC|川久保潔|1929|2019|81プロデュース|おねがい!サミアどん（サミアどん）;デヴィッド・ニーヴン 吹き替え
 UC|臼井正明|1928|2016||君の名は（ラジオドラマ）;恐怖の報酬 NETテレビ版（マリオ）
@@ -2897,7 +2908,7 @@ UC|魏涼子|1972||劇団青年座|チャン・ツィイーの吹替;ゴッド�
 UC|喜山茂雄|1973||東京俳優生活協同組合|機動戦士ガンダム THE ORIGIN（ランバ・ラル）;機動戦士ガンダムAGE（ディアン・フォンロイド）
 UC|上村典子|1963||青二プロダクション|ポケットモンスター（カチヌキミツヨ）;キテレツ大百科（熊田小百合）
 UC|野沢由香里|1957||青年座映画放送|彼女、お借りします（木ノ下和）;Glee（スー・シルベスター）;NCIS（ジェニー・シェパード）
-UC|唐沢潤|1960||演劇集団円|キル・ビル（ユマ・サーマンの吹替）;デスパレートな妻たち
+UC|唐沢潤|1960||演劇集団 円|キル・ビル（ユマ・サーマンの吹替）;デスパレートな妻たち
 UC|樋浦勉|1943||青年座映画放送|ブルース・ウィリスの吹替;CSI:科学捜査班（D・B・ラッセル）
 UC|金光宣明|非公表||81プロデュース|きかんしゃトーマス（スティーブン）;BLEACH 千年血戦篇（ドリスコール・ベルチ）;それでも町は廻っている（菊池貴則）
 UC|志村知幸|1963||賢プロダクション|ジョジョの奇妙な冒険 ダイヤモンドは砕けない（虹村形兆）;進撃の巨人（キッツ・ヴェールマン）;【推しの子】（金田一敏郎）
@@ -2906,7 +2917,7 @@ UC|鈴木勝美|1956||81プロデュース|超時空要塞マクロス（柿崎�
 UC|水内清光|1960||賢プロダクション|進撃の巨人 Wall Sina, Goodbye（ストラットマン）;Ergo Proxy（イギー）;バットマン:アーカム・ナイト（ジェームズ・ゴードン）
 UC|近藤玲子|1959|2007|マウスプロモーション|ブラック・ジャック 劇場版（リサ・シーゲル）;ルパン三世 PART III（ディアナ）
 UC|磯辺万沙子|1957||ステイラック|リメンバー・ミー（エレナ・リヴェラ）;天国大魔境（園長）;ダンダダン（鬼頭ナキ）
-UC|石住昭彦|1961||演劇集団 円円企画|アナと雪の女王（ウェーゼルトン公爵）;DEATH STRANDING（デッドマン）;ファインディング・ニモ（アンカー）
+UC|石住昭彦|1961||演劇集団 円|アナと雪の女王（ウェーゼルトン公爵）;DEATH STRANDING（デッドマン）;ファインディング・ニモ（アンカー）
 UC|下山吉光|1976||フリー|銀河英雄伝説 Die Neue These（ナレーション）;ヴィンランド・サガ（ハーフダン）;王様ランキング（デスハー）
 UC|坂詰貴之|1972||アクセント|Marvel デアデビル（パニッシャー〈ジョン・バーンサルの吹替〉）;痛快あばれはっちゃく（主演）
 UC|根本泰彦|1958||フクダ&Co.|グレイズ・アナトミー（デレク・シェパード）;ローグ・ワン/スター・ウォーズ・ストーリー（チアルート・イムウェ）;Ghost of Tsushima（安達潤真）
@@ -2938,7 +2949,7 @@ UC|福沙奈恵|||ピアレスガーベラ|アイカツ!（白樺リサ）;紅�
 UC|葉山いくみ|1984||クレアボイス|ストライク・ザ・ブラッド（煌坂紗矢華）;モンスターハンターストーリーズ（主人公〈女性〉）;コゼットの肖像（鏃みちる）
 UC|古谷静佳|1988||AxiS Management|日常（東雲なの）;Another（有田松子）;マケン姫っ!（水屋粳）
 UC|黒瀬ゆうこ|||VIMS|ハイスクール・フリート（納沙幸子）;くまクマ熊ベアー（くまきゅう）;ヘタリア The Beautiful World（イングランド〈女性〉）
-UC|原優子|1992||演劇集団円|棺姫のチャイカ（アカリ・アキュラ）;七つの大罪（グリアモール〈幼少期〉）;BEASTARS（シイラ）
+UC|原優子|1992||演劇集団 円|棺姫のチャイカ（アカリ・アキュラ）;七つの大罪（グリアモール〈幼少期〉）;BEASTARS（シイラ）
 UC|永野由祐|1994||アーツビジョン|白い砂のアクアトープ（比嘉瑛士）;アイドルマスター SideM（神楽麗）;魔法使いの約束（リケ）
 UC|小笠原仁|1994||EARLY WING|ARGONAVIS from BanG Dream!（旭那由多）;カードファイト!! ヴァンガード will+Dress（狐芝ライカ）;SSSS.DYNAZENON（淡木）
 UC|仁内建之|1933|2000|テアトル・エコー|新世紀GPXサイバーフォーミュラ EARLY DAYS RENEWAL（風見広之）;銀河戦国群雄伝ライ（鳳鳴）;電磁戦隊メガレンジャー（ギレール）
@@ -3104,7 +3115,7 @@ UC|鷹村彩花|2000||BLACK SHIP|CUE!（天童悠希）
 UC|宮原颯希|1998||81プロデュース|CUE!（赤川千紗）;結城友奈は勇者である 花結いのきらめき（花本美佳）
 UC|小峯愛未|1995||24chocolate|CUE!（宇津木聡里）
 UC|山崎エリイ|1997||ホリプロ|フレームアームズ・ガール（マテリア姉妹）;アクションヒロイン チアフルーツ（黄瀬美甘）
-UC|勝部演之|1938||演劇集団円|トイ・ストーリー3 吹替（ロッツォ・ハグベア）;ジャック・ニコルソン 吹替
+UC|勝部演之|1938||演劇集団 円|トイ・ストーリー3 吹替（ロッツォ・ハグベア）;ジャック・ニコルソン 吹替
 UC|荒川太朗|1956|2012|フリー|サザエさん（波野ノリスケ・2代目）;3丁目のタマ うちのタマ知りませんか?（ブル）;X-MEN 吹替（セイバートゥース）
 UC|手塚秀彰|1954||劇団青年座|機動戦士ガンダムUC（スベロア・ジンネマン）;マダガスカル 吹替（コワルスキー）
 UC|利根健太朗|1982||アイムエンタープライズ|バクマン。（服部哲）;うたわれるもの 偽りの仮面（オシュトル／ウコン）
@@ -3537,7 +3548,7 @@ N|上村彩子|1986||キャトルステラ|LIVE A LIVE〈2022年リメイク〉�
 N|中尾良平|1980||青二プロダクション|龍が如く0（ビリケン）;真・三國無双シリーズ（丁奉）
 N|太田悠介|1991||アライズプロジェクト|ファイアーエムブレム ヒーローズ（クライン）;ファイナルファンタジーXIV（ラウレンティウス）
 N|小野早稀|1990||オフィスアネモネ|けものフレンズ2（アライグマ）;ひめゴト（運子）;BEATLESS（遠藤ユカ）
-N|富岡美沙子|1988||アクロス エンタテインメント|BEATLESS Final Stage（紅霞）;ゴー!ゴー!びーくるずー（ミミィ）
+N|富岡美沙子|1988||アクロスエンタテインメント|BEATLESS Final Stage（紅霞）;ゴー!ゴー!びーくるずー（ミミィ）
 N|竹内恵美子|1990||81プロデュース|メルクストーリア（ラムハーン）;キラッとプリ☆チャン
 N|汐谷文康|1992||ゆーりんプロ|XL上司。（成田陸）
 N|大野智敬|||マウスプロモーション|トモダチゲーム（四部誠）;機動戦士ガンダムSEED FREEDOM（ユウ・キリシマ）;ハイキュー!! TO THE TOP（月岡千春）;メビウス・ダスト（ケイ）
@@ -3686,9 +3697,9 @@ N|広江美奈|||エムキューブ・デザイン|涼宮ハルヒの憂鬱（�
 N|山下まみ|1987||青二プロダクション|劇場版 BanG Dream! ぽっぴん'どりーむ!（山吹千紘）;ONE PIECE（トンタッタ）
 N|クリステル・チアリ|1976||青二プロダクション|薬師寺涼子の怪奇事件簿（リュシエンヌ）;おたすけマニー（キルリ）
 N|今橋かつよ|1963||Grue|人魚姫 マリーナの冒険（ダリア）;クッキングパパ（つとむ）
-N|つんこ|1992||フリーランス|D4DJ（三宅葵依）
+N|つんこ|1992||フリー|D4DJ（三宅葵依）
 N|山田麻莉奈|1995|||邪神ちゃんドロップキック（ぴの）;中卒労働者から始める高校生活（逢澤莉央）
-N|佐武宇綺|1992||フリーランス|スペース☆ダンディ（QT）;HUNTER×HUNTER〈2011年版〉（ポドンゴ＝ラポイ）
+N|佐武宇綺|1992||フリー|スペース☆ダンディ（QT）;HUNTER×HUNTER〈2011年版〉（ポドンゴ＝ラポイ）
 N|東恵美子|1924|2010||ドライビング Miss デイジー 吹き替え（ジェシカ・タンディ）;ノーバディーズ・フール 吹き替え（ジェシカ・タンディ）
 N|増田順司|1915|1989||ミステリー・ゾーン 吹き替え（エイス・ラーセン）
 N|上田吉二郎|1904|1972||ひょっこりひょうたん島（ケッサン）;スカイキッドブラック魔王（大臣）
@@ -3886,7 +3897,7 @@ function prCard(p){
 // gacha
 function pickRarity(min){
   const pool=ORD.filter(k=>ORD.indexOf(k)>=(min||0));
-  const tot=pool.reduce((s,k)=>s+RAR[k].rate,0);let x=Math.random()*tot;
+  const tot=pool.reduce((s,k)=>s+RAR[k].rate,0);if(!(tot>0))return pool[0];let x=Math.random()*tot;
   for(const k of pool){x-=RAR[k].rate;if(x<0)return k}return pool[pool.length-1];
 }
 const BYR={};VA.forEach(v=>(BYR[v.r]=BYR[v.r]||[]).push(v));
@@ -3897,9 +3908,9 @@ let gm=S.gm==='st'||S.gm==='pr'?S.gm:'va';   // 'pr'＝PRIMEモード（5連ガ�
 const isSt=()=>gm==='st',isPr=()=>gm==='pr';
 /* PRIMEカードの出方（V1.5・12月6日）：声優モードのガチャで、1枚ごとに約 PR_RATE% の確率で、レア度の抽選の前に PRIMEカードになる。
    出たPRIMEカードのランクは XR 5%・LR 15%・UR 25%・SSR 35%・SR 20%（PRATE）。PRIMEカードが出ないまま PR_TENJO 枚目になると、その1枚はPRIMEカード確定（S.pityP で数える） */
-const PR_RATE=0.3,PR_TENJO=1000;   // 天井を1000枚にして、全体でも約0.3%（約0.32%）に保つ
+let PR_RATE=0.3;const PR_TENJO=1000;   // 天井を1000枚にして、全体でも約0.3%（約0.32%）に保つ
 function pickPrime(min,W){W=W||PRATE;
-  const pool=PORD.filter(k=>rk(k)>=(min||0)&&(PBYR[k]||[]).length),tot=pool.reduce((s,k)=>s+W[k],0);let x=Math.random()*tot;
+  const pool=PORD.filter(k=>rk(k)>=(min||0)&&(PBYR[k]||[]).length),tot=pool.reduce((s,k)=>s+W[k],0);if(!(tot>0))return pool[0];let x=Math.random()*tot;
   for(const k of pool){x-=W[k];if(x<0)return k}return pool[pool.length-1]}
 function rollPrM(min){   // PRIMEモード：XR 2%・LR 8%・UR 20%・SSR 40%・SR 30%。100枚目までに LR 以上が出なければ、100枚目は LR 以上確定
   let tj=false;if((S.pityPM||0)>=TENJO-1){min=6;tj=true}
@@ -3908,7 +3919,8 @@ function rollPrM(min){   // PRIMEモード：XR 2%・LR 8%・UR 20%・SSR 40%・
 function roll(min){
   if(isPr())return rollPrM(min);
   if(!isSt()){const tp=(S.pityP||0)>=PR_TENJO-1,x=Math.random();   // PRIMEカード（声優モードだけ）。乱数が 0.42〜0.423 の帯に入ったとき（確率は0.3%。0や1の近くはレア度の抽選と重ならないよう、まんなかの帯を使う）
-    if(tp||(x>=0.42&&x<0.42+PR_RATE/100)){if(S.pity>=TENJO-1){min=Math.max(min||0,5);S.fl.tenjo=1}   // 声優の天井（UR以上確定）の1枚なら、UR以上のPRIMEカード
+    const lo=PR_RATE<=58?0.42:1-PR_RATE/100;   // 開発者モードで出現率を58%より高くしたときは、帯を下にずらす
+    if(tp||(x>=lo&&x<lo+PR_RATE/100)){if(S.pity>=TENJO-1){min=Math.max(min||0,5);S.fl.tenjo=1}   // 声優の天井（UR以上確定）の1枚なら、UR以上のPRIMEカード
       const r=pickPrime(min),list=PBYR[r],c=list[Math.min(list.length-1,Math.floor(Math.random()*list.length))];
       S.pityP=0;S.pity=rk(r)>=5?0:S.pity+1;if(tp)S.fl.tenjoP=1;return c}
     S.pityP=(S.pityP||0)+1}
@@ -3918,7 +3930,8 @@ function roll(min){
   S[pk]=ORD.indexOf(r)>=5?0:S[pk]+1;if(tj)S.fl.tenjo=1;return c}
 let busy=false,cur=[],mode=10;
 const BACK=`<svg viewBox="0 0 60 80" aria-hidden="true"><rect x="18" y="4" width="24" height="40" rx="12" fill="#6d5fa0"/><path d="M10 34Q10 60 30 60Q50 60 50 34" fill="none" stroke="#6d5fa0" stroke-width="4" stroke-linecap="round"/><rect x="28" y="60" width="4" height="10" fill="#6d5fa0"/><rect x="18" y="70" width="24" height="4" rx="2" fill="#6d5fa0"/></svg>`;
-function pityTxt(){if(isPr()){$('pity').textContent=`天井（LR以上確定）まで あと ${Math.max(1,TENJO-(S.pityPM||0))} 枚 ・ PRIME ${prOwnN()}/${PR.length}枚`;return}
+function pityTxt(){pityTxt0();if(typeof devOn!=='undefined'&&devOn)$('pity').textContent+=' ・ 開発者モード：確率を変更中'}
+function pityTxt0(){if(isPr()){$('pity').textContent=`天井（LR以上確定）まで あと ${Math.max(1,TENJO-(S.pityPM||0))} 枚 ・ PRIME ${prOwnN()}/${PR.length}枚`;return}
   const n=Math.max(1,TENJO-(isSt()?S.pityS:S.pity));   // 残りの枚数（こわれたセーブでも1より小さくしない）
   $('pity').textContent=isSt()?`天井（UR以上確定）まで あと ${n} 枚 ・ 制作会社 ${stOwnN()}/${ST.length}社`:`天井（UR以上確定）まで あと ${n} 枚 ・ PRIMEカード確定まで あと ${Math.max(1,PR_TENJO-(S.pityP||0))} 枚`}
 let lastGain=0;
@@ -3983,6 +3996,64 @@ function lrShow(c,isNew){
 }
 function lrHide(){clearTimeout(lrT);const fx=$('lrfx');fx.hidden=true;fx.innerHTML='';document.body.classList.remove('quake')}
 $('lrfx').onclick=lrHide;addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('lrfx').hidden)lrHide()});
+/* ===== 開発者モード（V1.58・隠し） =====
+   ヘッダーとフッターの版名（V1.58）を続けて10回タップすると開く、開発・確認用の画面。お知らせ・遊び方には載せていない。
+   ・確率の調整：レア度の割合（声優モード・アニメ制作会社モード共通）、PRIMEカードの出現率と出たときのランクの割合、PRIMEモードのランクの割合。
+     変えた確率は、このページを開いているあいだだけ有効（保存しない。再読み込みで元に戻る）。
+   ・カードの入手：まだ持っていないカードを1枚ずつ手に入れる（セーブに残る）。2回押すと実行する。 */
+const DEV0={rar:Object.fromEntries(ORD.map(k=>[k,RAR[k].rate])),pr:PR_RATE,prate:{...PRATE},pratem:{...PRATEM}};
+var devOn=false;   // var：初期化の前に pityTxt() から読まれても止まらないように
+function devChanged(){return ORD.some(k=>RAR[k].rate!==DEV0.rar[k])||PR_RATE!==DEV0.pr||PORD.some(k=>PRATE[k]!==DEV0.prate[k]||PRATEM[k]!==DEV0.pratem[k])}
+function devApply(){devOn=devChanged();pityTxt();ratesView()}
+function devReset(){ORD.forEach(k=>RAR[k].rate=DEV0.rar[k]);PR_RATE=DEV0.pr;PORD.forEach(k=>{PRATE[k]=DEV0.prate[k];PRATEM[k]=DEV0.pratem[k]});devApply()}
+function devPreset(k){
+  if(k==='reset')return devReset();
+  if(k==='lr')ORD.forEach(r=>RAR[r].rate=r==='LR'?100:0);
+  if(k==='ur')ORD.forEach(r=>RAR[r].rate=r==='LR'?DEV0.rar.LR:r==='UR'?DEV0.rar.UR:0);
+  if(k==='prime')PR_RATE=100;
+  if(k==='xr')PORD.forEach(r=>{PRATE[r]=r==='XR'?100:0;PRATEM[r]=r==='XR'?100:0});
+  devApply()}
+function devGet(kind){
+  const L=kind==='va'?VA:kind==='st'?ST:kind==='pr'?PR:[...VA,...ST,...PR];let n=0;
+  L.forEach(c=>{if(!ownC(c)){addC(c);n++}});
+  save();stats();try{dex()}catch(e){}checkAch();return n}
+const devNum=v=>{const x=parseFloat(v);return isFinite(x)&&x>=0?Math.min(x,100):0};
+const devFmt=x=>String(Math.round(x*1000)/1000);
+function devOpen(){
+  const m=$('modal');if(busy)return;
+  const inp=(attr,k,v)=>`<label><b>${k}</b><input type="number" inputmode="decimal" min="0" max="100" step="any" ${attr}="${k}" value="${devFmt(v)}" aria-label="${k}の割合（%）"></label>`;
+  const tot=()=>devFmt(ORD.reduce((s,k)=>s+RAR[k].rate,0));
+  m.innerHTML=`<div class="mbox"><div class="panel devp" role="dialog" aria-label="開発者モード"><h3>開発者モード</h3>
+  <p>開発・確認用の画面です。確率の変更は、このページを開いているあいだだけ有効です（ページを読みこみ直すと元に戻ります）。カードの入手はセーブに残ります。</p>
+  <h4>レア度の割合（%・声優モードとアニメ制作会社モード）</h4>
+  <div class="devg">${ORD.slice().reverse().map(k=>inp('data-rar',k,RAR[k].rate)).join('')}</div>
+  <p>合計 <b id="devTot">${tot()}</b>%（合計が100でなくても、割合の比で抽選します）</p>
+  <h4>PRIMEカード（声優モード）</h4>
+  <div class="devg"><label><b>出現率</b><input type="number" inputmode="decimal" min="0" max="100" step="any" data-pr="1" value="${devFmt(PR_RATE)}" aria-label="PRIMEカードの出現率（%）"></label></div>
+  <p>出たときのランクの割合（%）</p>
+  <div class="devg">${PORD.slice().reverse().map(k=>inp('data-prate',k,PRATE[k])).join('')}</div>
+  <h4>PRIMEモード（5連）のランクの割合（%）</h4>
+  <div class="devg">${PORD.slice().reverse().map(k=>inp('data-pratem',k,PRATEM[k])).join('')}</div>
+  <div class="devb"><button type="button" data-preset="lr">LRだけ</button><button type="button" data-preset="ur">UR以上だけ</button><button type="button" data-preset="prime">PRIMEだけ（声優モード）</button><button type="button" data-preset="xr">PRIMEはXRだけ</button><button type="button" data-preset="reset">元の確率に戻す</button></div>
+  <h4>カードの入手</h4>
+  <p>まだ持っていないカードを1枚ずつ手に入れます。ボタンを2回押すと実行します。</p>
+  <div class="devb"><button type="button" data-get="va">声優カード（${VA.length.toLocaleString('ja-JP')}人）</button><button type="button" data-get="st">制作会社カード（${ST.length}社）</button><button type="button" data-get="pr">PRIMEカード（${PR.length}枚）</button><button type="button" data-get="all">すべてのカード</button></div>
+  <p class="devmsg" id="devMsg" role="status"></p>
+  <button class="btn" id="mClose">閉じる</button></div></div>`;
+  m.hidden=false;$('mClose').onclick=close;$('mClose').focus();
+  m.onclick=e=>{if(e.target===m||e.target.classList.contains('mbox'))return close();
+    const pb=e.target.closest('[data-preset]');if(pb){sfx('tap');devPreset(pb.dataset.preset);devOpen();$('devMsg').textContent=pb.dataset.preset==='reset'?'元の確率に戻しました。':'確率を変更しました。';return}
+    const gb=e.target.closest('[data-get]');if(gb){
+      if(!gb.classList.contains('arm')){m.querySelectorAll('[data-get].arm').forEach(x=>{x.classList.remove('arm');x.textContent=x.dataset.lab});gb.dataset.lab=gb.textContent;gb.classList.add('arm');gb.textContent='もう一度押すと入手します';return}
+      const n=devGet(gb.dataset.get);gb.classList.remove('arm');gb.textContent=gb.dataset.lab;sfx('coin');$('devMsg').textContent=n?`まだ持っていなかったカードを ${n.toLocaleString('ja-JP')} 枚 手に入れました。`:'すべて持っています。'}};
+  m.oninput=e=>{const t=e.target;if(t.tagName!=='INPUT'||!t.closest('.devp'))return;const v=devNum(t.value);
+    if(t.dataset.rar)RAR[t.dataset.rar].rate=v;else if(t.dataset.pr)PR_RATE=v;else if(t.dataset.prate)PRATE[t.dataset.prate]=v;else if(t.dataset.pratem)PRATEM[t.dataset.pratem]=v;
+    devApply();const d=$('devTot');if(d)d.textContent=tot();$('devMsg').textContent=devOn?'確率を変更中です（このページを開いているあいだだけ）。':'元の確率です。'};
+}
+// 版名を続けて10回タップすると開く（前のタップから1.5秒以上あくと、数え直す）
+let devTaps=0,devLast=0;
+function devTap(){const t=Date.now();devTaps=t-devLast<=1500?devTaps+1:1;devLast=t;if(devTaps>=10){devTaps=0;devOpen()}}
+$('ver').addEventListener('click',devTap);$('verF').addEventListener('click',devTap);
 const SITE_FALLBACK='https://claude.ai/artifact/B4vHWUmJ7QyY6FoCMvjuRM';
 function siteUrl(){try{const l=location;if(l.protocol==='https:'&&/\.github\.io$/.test(l.hostname)){return l.origin+l.pathname.replace(/index\.html$/,'')}}catch(e){}return SITE_FALLBACK}
 function shareText(){
@@ -4146,8 +4217,13 @@ const SFX={
 function sfx(n,...a){if(!sfxOn)return;const ua=navigator.userActivation;if(ua&&!ua.hasBeenActive)return;try{SFX[n](...a)}catch(e){}}
 function sfxUI(){const b=$('sfxBtn');b.setAttribute('aria-pressed',sfxOn);$('sfxTxt').textContent=sfxOn?'ON':'OFF';b.setAttribute('aria-label','効果音 '+(sfxOn?'オン':'オフ'))}
 $('sfxBtn').onclick=()=>{sfxOn=!sfxOn;try{localStorage.setItem(SFX_KEY,sfxOn?'1':'0')}catch(e){}sfxUI();if(sfxOn)sfx('tap')};sfxUI();
-const VER='V1.55',NEWS_KEY='seiyuGacha.newsSeen';
+const VER='V1.58',NEWS_KEY='seiyuGacha.newsSeen';
 const NEWS=[
+{id:'n20',v:'V1.58',date:'2026-12-18',tag:'アップデート',title:'V1.58 アップデート',items:[
+'【V1.58】版の名前を「V1.58」にしました（12月18日）。',
+'【不具合の修正】図鑑の「所属事務所で絞り込み」で、同じ事務所が表記のちがいで別々の選択肢に分かれていたのを直しました（アクロスエンタテインメント、演劇集団 円、アクターズセブン）。「フリーランス」と「フリー」も「フリー」にそろえました。',
+'【不具合の修正】所属事務所の誤りを直しました。蒼井翔太と倉知玲鳳は、事務所を離れて現在はフリーです。石住昭彦の所属が「演劇集団 円円企画」と2つの名前がつながって表示されていたのを「演劇集団 円」に直しました。'
+]},
 {id:'n19',v:'V1.55',date:'2026-12-07',tag:'アップデート',title:'V1.55 アップデート',items:[
 '【V1.55】版の名前を「V1.55」にしました（12月7日）。',
 '【PRIMEカード】PRIMEカードを99枚追加しました（641枚 → 740枚・319人 → 369人）。今回から、通常カードがR・UCの声優にもPRIMEカードがあります（Aqours・Liella!・μ’s・虹ヶ咲学園スクールアイドル同好会・BanG Dream!のメンバーなど）。ランクは XR 31枚・LR 179枚・UR 275枚・SSR 224枚・SR 31枚になりました。',
